@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BorrowEase")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c80a0349271b28297478d08681a4405d5ea3e6ed")]
 [assembly: System.Reflection.AssemblyProductAttribute("BorrowEase")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BorrowEase")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

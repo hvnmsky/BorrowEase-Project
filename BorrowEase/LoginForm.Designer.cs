@@ -73,17 +73,18 @@
             pnlBrand.Controls.Add(lblBrandSubtitle);
             pnlBrand.Controls.Add(lblBrandName);
             pnlBrand.Location = new Point(0, 0);
+            pnlBrand.Margin = new Padding(3, 4, 3, 4);
             pnlBrand.Name = "pnlBrand";
-            pnlBrand.Size = new Size(440, 863);
+            pnlBrand.Size = new Size(503, 1151);
             pnlBrand.TabIndex = 0;
             // 
             // lblBrandTagline
             // 
             lblBrandTagline.Font = new Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             lblBrandTagline.ForeColor = Color.White;
-            lblBrandTagline.Location = new Point(55, 468);
+            lblBrandTagline.Location = new Point(63, 624);
             lblBrandTagline.Name = "lblBrandTagline";
-            lblBrandTagline.Size = new Size(330, 65);
+            lblBrandTagline.Size = new Size(377, 87);
             lblBrandTagline.TabIndex = 2;
             lblBrandTagline.Text = "Manage your equipment. Simplify your borrowing.";
             lblBrandTagline.TextAlign = ContentAlignment.MiddleCenter;
@@ -92,9 +93,9 @@
             // 
             lblBrandSubtitle.BackColor = Color.Transparent;
             lblBrandSubtitle.ForeColor = Color.White;
-            lblBrandSubtitle.Location = new Point(55, 363);
+            lblBrandSubtitle.Location = new Point(63, 484);
             lblBrandSubtitle.Name = "lblBrandSubtitle";
-            lblBrandSubtitle.Size = new Size(330, 30);
+            lblBrandSubtitle.Size = new Size(377, 40);
             lblBrandSubtitle.TabIndex = 1;
             lblBrandSubtitle.Text = "EQUIPMENT MANAGEMENT SYSTEM";
             lblBrandSubtitle.TextAlign = ContentAlignment.MiddleCenter;
@@ -104,12 +105,13 @@
             lblBrandName.BackColor = Color.Transparent;
             lblBrandName.Font = new Font("Segoe UI", 36F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblBrandName.ForeColor = Color.White;
-            lblBrandName.Location = new Point(75, 298);
+            lblBrandName.Location = new Point(86, 397);
             lblBrandName.Name = "lblBrandName";
-            lblBrandName.Size = new Size(304, 60);
+            lblBrandName.Size = new Size(347, 80);
             lblBrandName.TabIndex = 0;
             lblBrandName.Text = "BorrowEase";
             lblBrandName.TextAlign = ContentAlignment.MiddleCenter;
+            lblBrandName.Click += lblBrandName_Click;
             // 
             // pnlAuthentication
             // 
@@ -120,9 +122,10 @@
             pnlAuthentication.Controls.Add(btnShowLogin);
             pnlAuthentication.Controls.Add(lblAuthDescription);
             pnlAuthentication.Controls.Add(lblWelcome);
-            pnlAuthentication.Location = new Point(440, 0);
+            pnlAuthentication.Location = new Point(503, 0);
+            pnlAuthentication.Margin = new Padding(3, 4, 3, 4);
             pnlAuthentication.Name = "pnlAuthentication";
-            pnlAuthentication.Size = new Size(826, 860);
+            pnlAuthentication.Size = new Size(944, 1147);
             pnlAuthentication.TabIndex = 1;
             // 
             // pnlLoginSection
@@ -136,9 +139,10 @@
             pnlLoginSection.Controls.Add(lblPassword);
             pnlLoginSection.Controls.Add(txtUsername);
             pnlLoginSection.Controls.Add(lblUsername);
-            pnlLoginSection.Location = new Point(117, 333);
+            pnlLoginSection.Location = new Point(134, 444);
+            pnlLoginSection.Margin = new Padding(3, 4, 3, 4);
             pnlLoginSection.Name = "pnlLoginSection";
-            pnlLoginSection.Size = new Size(590, 420);
+            pnlLoginSection.Size = new Size(674, 560);
             pnlLoginSection.TabIndex = 4;
             // 
             // btnSignIn
@@ -148,9 +152,10 @@
             btnSignIn.FlatStyle = FlatStyle.Flat;
             btnSignIn.Font = new Font("Segoe UI", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnSignIn.ForeColor = Color.White;
-            btnSignIn.Location = new Point(35, 310);
+            btnSignIn.Location = new Point(40, 413);
+            btnSignIn.Margin = new Padding(3, 4, 3, 4);
             btnSignIn.Name = "btnSignIn";
-            btnSignIn.Size = new Size(510, 48);
+            btnSignIn.Size = new Size(583, 64);
             btnSignIn.TabIndex = 8;
             btnSignIn.Text = "SIGN IN";
             btnSignIn.UseVisualStyleBackColor = false;
@@ -161,27 +166,28 @@
             cmbLoginRole.DropDownStyle = ComboBoxStyle.DropDownList;
             cmbLoginRole.FormattingEnabled = true;
             cmbLoginRole.Items.AddRange(new object[] { "Admin", "Staff", "Borrower" });
-            cmbLoginRole.Location = new Point(30, 238);
+            cmbLoginRole.Location = new Point(34, 317);
+            cmbLoginRole.Margin = new Padding(3, 4, 3, 4);
             cmbLoginRole.Name = "cmbLoginRole";
-            cmbLoginRole.Size = new Size(510, 23);
+            cmbLoginRole.Size = new Size(582, 28);
             cmbLoginRole.TabIndex = 7;
             // 
             // lblLoginRole
             // 
             lblLoginRole.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblLoginRole.ForeColor = Color.FromArgb(22, 45, 73);
-            lblLoginRole.Location = new Point(30, 210);
+            lblLoginRole.Location = new Point(34, 280);
             lblLoginRole.Name = "lblLoginRole";
-            lblLoginRole.Size = new Size(510, 25);
+            lblLoginRole.Size = new Size(583, 33);
             lblLoginRole.TabIndex = 6;
             lblLoginRole.Text = "Account Type";
             // 
             // lnkForgotPassword
             // 
             lnkForgotPassword.LinkColor = Color.FromArgb(40, 107, 170);
-            lnkForgotPassword.Location = new Point(400, 165);
+            lnkForgotPassword.Location = new Point(457, 220);
             lnkForgotPassword.Name = "lnkForgotPassword";
-            lnkForgotPassword.Size = new Size(145, 25);
+            lnkForgotPassword.Size = new Size(166, 33);
             lnkForgotPassword.TabIndex = 5;
             lnkForgotPassword.TabStop = true;
             lnkForgotPassword.Text = "Forgot Password?";
@@ -192,9 +198,10 @@
             // 
             chkShowPassword.BackColor = Color.Transparent;
             chkShowPassword.ForeColor = Color.FromArgb(100, 116, 139);
-            chkShowPassword.Location = new Point(30, 165);
+            chkShowPassword.Location = new Point(34, 220);
+            chkShowPassword.Margin = new Padding(3, 4, 3, 4);
             chkShowPassword.Name = "chkShowPassword";
-            chkShowPassword.Size = new Size(150, 25);
+            chkShowPassword.Size = new Size(171, 33);
             chkShowPassword.TabIndex = 4;
             chkShowPassword.Text = "Show Password";
             chkShowPassword.UseVisualStyleBackColor = false;
@@ -203,9 +210,10 @@
             // txtPassword
             // 
             txtPassword.BorderStyle = BorderStyle.FixedSingle;
-            txtPassword.Location = new Point(30, 118);
+            txtPassword.Location = new Point(34, 157);
+            txtPassword.Margin = new Padding(3, 4, 3, 4);
             txtPassword.Name = "txtPassword";
-            txtPassword.Size = new Size(510, 23);
+            txtPassword.Size = new Size(583, 27);
             txtPassword.TabIndex = 3;
             txtPassword.UseSystemPasswordChar = true;
             // 
@@ -213,27 +221,28 @@
             // 
             lblPassword.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblPassword.ForeColor = Color.FromArgb(22, 45, 73);
-            lblPassword.Location = new Point(30, 90);
+            lblPassword.Location = new Point(34, 120);
             lblPassword.Name = "lblPassword";
-            lblPassword.Size = new Size(510, 25);
+            lblPassword.Size = new Size(583, 33);
             lblPassword.TabIndex = 2;
             lblPassword.Text = "Password:";
             // 
             // txtUsername
             // 
             txtUsername.BorderStyle = BorderStyle.FixedSingle;
-            txtUsername.Location = new Point(30, 38);
+            txtUsername.Location = new Point(34, 51);
+            txtUsername.Margin = new Padding(3, 4, 3, 4);
             txtUsername.Name = "txtUsername";
-            txtUsername.Size = new Size(510, 23);
+            txtUsername.Size = new Size(583, 27);
             txtUsername.TabIndex = 1;
             // 
             // lblUsername
             // 
             lblUsername.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblUsername.ForeColor = Color.FromArgb(22, 45, 73);
-            lblUsername.Location = new Point(30, 10);
+            lblUsername.Location = new Point(34, 13);
             lblUsername.Name = "lblUsername";
-            lblUsername.Size = new Size(510, 25);
+            lblUsername.Size = new Size(583, 33);
             lblUsername.TabIndex = 0;
             lblUsername.Text = "Username:";
             // 
@@ -251,9 +260,10 @@
             pnlSignupSection.Controls.Add(lblSignupUsername);
             pnlSignupSection.Controls.Add(txtFullName);
             pnlSignupSection.Controls.Add(lblFullName);
-            pnlSignupSection.Location = new Point(119, 333);
+            pnlSignupSection.Location = new Point(136, 444);
+            pnlSignupSection.Margin = new Padding(3, 4, 3, 4);
             pnlSignupSection.Name = "pnlSignupSection";
-            pnlSignupSection.Size = new Size(590, 420);
+            pnlSignupSection.Size = new Size(674, 560);
             pnlSignupSection.TabIndex = 5;
             pnlSignupSection.Visible = false;
             // 
@@ -265,9 +275,10 @@
             btnCreateAccount.FlatStyle = FlatStyle.Flat;
             btnCreateAccount.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnCreateAccount.ForeColor = Color.White;
-            btnCreateAccount.Location = new Point(186, 356);
+            btnCreateAccount.Location = new Point(213, 475);
+            btnCreateAccount.Margin = new Padding(3, 4, 3, 4);
             btnCreateAccount.Name = "btnCreateAccount";
-            btnCreateAccount.Size = new Size(383, 45);
+            btnCreateAccount.Size = new Size(438, 60);
             btnCreateAccount.TabIndex = 11;
             btnCreateAccount.Text = "CREATE ACCOUNT";
             btnCreateAccount.UseVisualStyleBackColor = false;
@@ -275,9 +286,10 @@
             // 
             // chkSignupShowPassword
             // 
-            chkSignupShowPassword.Location = new Point(30, 350);
+            chkSignupShowPassword.Location = new Point(34, 467);
+            chkSignupShowPassword.Margin = new Padding(3, 4, 3, 4);
             chkSignupShowPassword.Name = "chkSignupShowPassword";
-            chkSignupShowPassword.Size = new Size(150, 25);
+            chkSignupShowPassword.Size = new Size(171, 33);
             chkSignupShowPassword.TabIndex = 10;
             chkSignupShowPassword.Text = "Show Password";
             chkSignupShowPassword.UseVisualStyleBackColor = true;
@@ -285,35 +297,37 @@
             // 
             // txtConfirmPassword
             // 
-            txtConfirmPassword.Location = new Point(30, 315);
+            txtConfirmPassword.Location = new Point(34, 420);
+            txtConfirmPassword.Margin = new Padding(3, 4, 3, 4);
             txtConfirmPassword.Name = "txtConfirmPassword";
-            txtConfirmPassword.Size = new Size(510, 23);
+            txtConfirmPassword.Size = new Size(582, 27);
             txtConfirmPassword.TabIndex = 9;
             txtConfirmPassword.UseSystemPasswordChar = true;
             // 
             // lblConfirmPassword
             // 
             lblConfirmPassword.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblConfirmPassword.Location = new Point(30, 290);
+            lblConfirmPassword.Location = new Point(34, 387);
             lblConfirmPassword.Name = "lblConfirmPassword";
-            lblConfirmPassword.Size = new Size(510, 25);
+            lblConfirmPassword.Size = new Size(583, 33);
             lblConfirmPassword.TabIndex = 8;
             lblConfirmPassword.Text = "Confirm Password";
             // 
             // txtSignupPassword
             // 
-            txtSignupPassword.Location = new Point(30, 250);
+            txtSignupPassword.Location = new Point(34, 333);
+            txtSignupPassword.Margin = new Padding(3, 4, 3, 4);
             txtSignupPassword.Name = "txtSignupPassword";
-            txtSignupPassword.Size = new Size(510, 23);
+            txtSignupPassword.Size = new Size(582, 27);
             txtSignupPassword.TabIndex = 7;
             txtSignupPassword.UseSystemPasswordChar = true;
             // 
             // lblSignupPassword
             // 
             lblSignupPassword.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblSignupPassword.Location = new Point(30, 220);
+            lblSignupPassword.Location = new Point(34, 293);
             lblSignupPassword.Name = "lblSignupPassword";
-            lblSignupPassword.Size = new Size(510, 25);
+            lblSignupPassword.Size = new Size(583, 33);
             lblSignupPassword.TabIndex = 6;
             lblSignupPassword.Text = "Password:";
             // 
@@ -322,49 +336,52 @@
             cmbSignupRole.DropDownStyle = ComboBoxStyle.DropDownList;
             cmbSignupRole.FormattingEnabled = true;
             cmbSignupRole.Items.AddRange(new object[] { "Staff", "Borrower" });
-            cmbSignupRole.Location = new Point(30, 180);
+            cmbSignupRole.Location = new Point(34, 240);
+            cmbSignupRole.Margin = new Padding(3, 4, 3, 4);
             cmbSignupRole.Name = "cmbSignupRole";
-            cmbSignupRole.Size = new Size(510, 23);
+            cmbSignupRole.Size = new Size(582, 28);
             cmbSignupRole.TabIndex = 5;
             // 
             // lblSignupRole
             // 
             lblSignupRole.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblSignupRole.Location = new Point(30, 150);
+            lblSignupRole.Location = new Point(34, 200);
             lblSignupRole.Name = "lblSignupRole";
-            lblSignupRole.Size = new Size(510, 25);
+            lblSignupRole.Size = new Size(583, 33);
             lblSignupRole.TabIndex = 4;
             lblSignupRole.Text = "Account Type:";
             // 
             // txtSignupUsername
             // 
-            txtSignupUsername.Location = new Point(30, 110);
+            txtSignupUsername.Location = new Point(34, 147);
+            txtSignupUsername.Margin = new Padding(3, 4, 3, 4);
             txtSignupUsername.Name = "txtSignupUsername";
-            txtSignupUsername.Size = new Size(510, 23);
+            txtSignupUsername.Size = new Size(582, 27);
             txtSignupUsername.TabIndex = 3;
             // 
             // lblSignupUsername
             // 
             lblSignupUsername.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblSignupUsername.Location = new Point(30, 80);
+            lblSignupUsername.Location = new Point(34, 107);
             lblSignupUsername.Name = "lblSignupUsername";
-            lblSignupUsername.Size = new Size(510, 25);
+            lblSignupUsername.Size = new Size(583, 33);
             lblSignupUsername.TabIndex = 2;
             lblSignupUsername.Text = "Username:";
             // 
             // txtFullName
             // 
-            txtFullName.Location = new Point(30, 40);
+            txtFullName.Location = new Point(34, 53);
+            txtFullName.Margin = new Padding(3, 4, 3, 4);
             txtFullName.Name = "txtFullName";
-            txtFullName.Size = new Size(510, 23);
+            txtFullName.Size = new Size(582, 27);
             txtFullName.TabIndex = 1;
             // 
             // lblFullName
             // 
             lblFullName.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblFullName.Location = new Point(30, 10);
+            lblFullName.Location = new Point(34, 13);
             lblFullName.Name = "lblFullName";
-            lblFullName.Size = new Size(510, 25);
+            lblFullName.Size = new Size(583, 33);
             lblFullName.TabIndex = 0;
             lblFullName.Text = "Full Name:";
             // 
@@ -376,9 +393,10 @@
             btnShowSignup.FlatStyle = FlatStyle.Flat;
             btnShowSignup.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnShowSignup.ForeColor = Color.FromArgb(22, 45, 73);
-            btnShowSignup.Location = new Point(419, 213);
+            btnShowSignup.Location = new Point(479, 284);
+            btnShowSignup.Margin = new Padding(3, 4, 3, 4);
             btnShowSignup.Name = "btnShowSignup";
-            btnShowSignup.Size = new Size(250, 45);
+            btnShowSignup.Size = new Size(286, 60);
             btnShowSignup.TabIndex = 3;
             btnShowSignup.Text = "SIGN UP";
             btnShowSignup.UseVisualStyleBackColor = false;
@@ -392,9 +410,10 @@
             btnShowLogin.FlatStyle = FlatStyle.Flat;
             btnShowLogin.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnShowLogin.ForeColor = Color.White;
-            btnShowLogin.Location = new Point(159, 213);
+            btnShowLogin.Location = new Point(182, 284);
+            btnShowLogin.Margin = new Padding(3, 4, 3, 4);
             btnShowLogin.Name = "btnShowLogin";
-            btnShowLogin.Size = new Size(250, 45);
+            btnShowLogin.Size = new Size(286, 60);
             btnShowLogin.TabIndex = 2;
             btnShowLogin.Text = "LOGIN";
             btnShowLogin.UseVisualStyleBackColor = false;
@@ -404,9 +423,9 @@
             // 
             lblAuthDescription.BackColor = Color.Transparent;
             lblAuthDescription.ForeColor = Color.FromArgb(100, 116, 139);
-            lblAuthDescription.Location = new Point(162, 158);
+            lblAuthDescription.Location = new Point(185, 211);
             lblAuthDescription.Name = "lblAuthDescription";
-            lblAuthDescription.Size = new Size(530, 30);
+            lblAuthDescription.Size = new Size(606, 40);
             lblAuthDescription.TabIndex = 1;
             lblAuthDescription.Text = "Please sign in or create an account to continue.";
             // 
@@ -415,21 +434,22 @@
             lblWelcome.BackColor = Color.Transparent;
             lblWelcome.Font = new Font("Segoe UI", 26.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblWelcome.ForeColor = Color.FromArgb(22, 45, 73);
-            lblWelcome.Location = new Point(159, 103);
+            lblWelcome.Location = new Point(182, 137);
             lblWelcome.Name = "lblWelcome";
-            lblWelcome.Size = new Size(530, 50);
+            lblWelcome.Size = new Size(606, 67);
             lblWelcome.TabIndex = 0;
             lblWelcome.Text = "Welcome to BorrowEase!";
             // 
             // LoginForm
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.White;
-            ClientSize = new Size(1264, 862);
+            ClientSize = new Size(1445, 1055);
             Controls.Add(pnlAuthentication);
             Controls.Add(pnlBrand);
             FormBorderStyle = FormBorderStyle.FixedSingle;
+            Margin = new Padding(3, 4, 3, 4);
             MaximizeBox = false;
             Name = "LoginForm";
             StartPosition = FormStartPosition.CenterScreen;

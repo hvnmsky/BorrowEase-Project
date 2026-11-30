@@ -28,17 +28,17 @@
         /// </summary>
         private void InitializeComponent()
         {
-            DataGridViewCellStyle dataGridViewCellStyle89 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle90 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle91 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle92 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle93 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle94 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle95 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle96 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle97 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle98 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle99 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle4 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle5 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle6 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle7 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle8 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle9 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle10 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle11 = new DataGridViewCellStyle();
             pnlHeader = new Panel();
             lnkAdminProfile = new LinkLabel();
             lblHeaderSubtitle = new Label();
@@ -52,6 +52,66 @@
             btnDashboard = new Button();
             lblMenuTitle = new Label();
             pnlContent = new Panel();
+            pnlReturnsPage = new Panel();
+            pnlReturnsTable = new Panel();
+            dgvReturns = new DataGridView();
+            colReturnBorrowingID = new DataGridViewTextBoxColumn();
+            colReturnBorrowerNumber = new DataGridViewTextBoxColumn();
+            colReturnBorrowerName = new DataGridViewTextBoxColumn();
+            colReturnEquipment = new DataGridViewTextBoxColumn();
+            colReturnBorrowDate = new DataGridViewTextBoxColumn();
+            colReturnDueDate = new DataGridViewTextBoxColumn();
+            colReturnDate = new DataGridViewTextBoxColumn();
+            colReturnStatus = new DataGridViewTextBoxColumn();
+            colReturnCondition = new DataGridViewTextBoxColumn();
+            lblReturnsTableTitle = new Label();
+            btnViewReturnDetails = new Button();
+            btnProcessReturn = new Button();
+            btnSearchReturns = new Button();
+            cmbReturnStatus = new ComboBox();
+            txtSearchReturns = new TextBox();
+            lblReturnsSubtitle = new Label();
+            lblReturnsTitle = new Label();
+            pnlHistoryPage = new Panel();
+            pnlHistoryTable = new Panel();
+            dgvHistory = new DataGridView();
+            colHistoryID = new DataGridViewTextBoxColumn();
+            colHistoryBorrowerNumber = new DataGridViewTextBoxColumn();
+            colHistoryBorrowerName = new DataGridViewTextBoxColumn();
+            colHistoryEquipment = new DataGridViewTextBoxColumn();
+            colHistoryType = new DataGridViewTextBoxColumn();
+            colHistoryDate = new DataGridViewTextBoxColumn();
+            colHistoryDueDate = new DataGridViewTextBoxColumn();
+            colHistoryStatus = new DataGridViewTextBoxColumn();
+            lblHistoryTableTitle = new Label();
+            btnClearHistory = new Button();
+            btnViewHistoryDetails = new Button();
+            btnSearchHistory = new Button();
+            dtpHistoryDate = new DateTimePicker();
+            cmbHistoryType = new ComboBox();
+            txtSearchHistory = new TextBox();
+            lblHistorySubtitle = new Label();
+            lblHistoryTitle = new Label();
+            pnlBorrowersPage = new Panel();
+            pnlBorrowersTable = new Panel();
+            dgvBorrowers = new DataGridView();
+            colBorrowerID = new DataGridViewTextBoxColumn();
+            colDepartmentCourse = new DataGridViewTextBoxColumn();
+            colContactNumber = new DataGridViewTextBoxColumn();
+            colBorrowerStatus = new DataGridViewTextBoxColumn();
+            colBorrowerType = new DataGridViewTextBoxColumn();
+            colBorrowerNumber = new DataGridViewTextBoxColumn();
+            colBorrowerName = new DataGridViewTextBoxColumn();
+            lblBorrowersTableTitle = new Label();
+            btnDeleteBorrower = new Button();
+            btnEditBorrower = new Button();
+            btnAddBorrower = new Button();
+            btnSearchBorrowers = new Button();
+            cmbBorrowerStatus = new ComboBox();
+            cmbBorrowerType = new ComboBox();
+            txtSearchBorrowers = new TextBox();
+            lblBorrowersSubtitle = new Label();
+            lblBorrowersTitle = new Label();
             pnlEquipmentPage = new Panel();
             pnlEquipmentForm = new Panel();
             lblSubtitle = new Label();
@@ -131,69 +191,18 @@
             pnlAdminProfilePage = new Panel();
             lblAdminProfileSubtitle = new Label();
             lblAdminProfileTitle = new Label();
-            pnlHistoryPage = new Panel();
-            pnlHistoryTable = new Panel();
-            dgvHistory = new DataGridView();
-            colHistoryID = new DataGridViewTextBoxColumn();
-            colHistoryBorrowerNumber = new DataGridViewTextBoxColumn();
-            colHistoryBorrowerName = new DataGridViewTextBoxColumn();
-            colHistoryEquipment = new DataGridViewTextBoxColumn();
-            colHistoryType = new DataGridViewTextBoxColumn();
-            colHistoryDate = new DataGridViewTextBoxColumn();
-            colHistoryDueDate = new DataGridViewTextBoxColumn();
-            colHistoryStatus = new DataGridViewTextBoxColumn();
-            lblHistoryTableTitle = new Label();
-            btnClearHistory = new Button();
-            btnViewHistoryDetails = new Button();
-            btnSearchHistory = new Button();
-            dtpHistoryDate = new DateTimePicker();
-            cmbHistoryType = new ComboBox();
-            txtSearchHistory = new TextBox();
-            lblHistorySubtitle = new Label();
-            lblHistoryTitle = new Label();
-            pnlReturnsPage = new Panel();
-            pnlReturnsTable = new Panel();
-            dgvReturns = new DataGridView();
-            colReturnBorrowingID = new DataGridViewTextBoxColumn();
-            colReturnBorrowerNumber = new DataGridViewTextBoxColumn();
-            colReturnBorrowerName = new DataGridViewTextBoxColumn();
-            colReturnEquipment = new DataGridViewTextBoxColumn();
-            colReturnBorrowDate = new DataGridViewTextBoxColumn();
-            colReturnDueDate = new DataGridViewTextBoxColumn();
-            colReturnDate = new DataGridViewTextBoxColumn();
-            colReturnStatus = new DataGridViewTextBoxColumn();
-            colReturnCondition = new DataGridViewTextBoxColumn();
-            lblReturnsTableTitle = new Label();
-            btnViewReturnDetails = new Button();
-            btnProcessReturn = new Button();
-            btnSearchReturns = new Button();
-            cmbReturnStatus = new ComboBox();
-            txtSearchReturns = new TextBox();
-            lblReturnsSubtitle = new Label();
-            lblReturnsTitle = new Label();
-            pnlBorrowersPage = new Panel();
-            pnlBorrowersTable = new Panel();
-            dgvBorrowers = new DataGridView();
-            colBorrowerID = new DataGridViewTextBoxColumn();
-            colDepartmentCourse = new DataGridViewTextBoxColumn();
-            colContactNumber = new DataGridViewTextBoxColumn();
-            colBorrowerStatus = new DataGridViewTextBoxColumn();
-            colBorrowerType = new DataGridViewTextBoxColumn();
-            colBorrowerNumber = new DataGridViewTextBoxColumn();
-            colBorrowerName = new DataGridViewTextBoxColumn();
-            lblBorrowersTableTitle = new Label();
-            btnDeleteBorrower = new Button();
-            btnEditBorrower = new Button();
-            btnAddBorrower = new Button();
-            btnSearchBorrowers = new Button();
-            cmbBorrowerStatus = new ComboBox();
-            cmbBorrowerType = new ComboBox();
-            txtSearchBorrowers = new TextBox();
-            lblBorrowersSubtitle = new Label();
-            lblBorrowersTitle = new Label();
             pnlHeader.SuspendLayout();
             pnlSidebar.SuspendLayout();
             pnlContent.SuspendLayout();
+            pnlReturnsPage.SuspendLayout();
+            pnlReturnsTable.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)dgvReturns).BeginInit();
+            pnlHistoryPage.SuspendLayout();
+            pnlHistoryTable.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)dgvHistory).BeginInit();
+            pnlBorrowersPage.SuspendLayout();
+            pnlBorrowersTable.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)dgvBorrowers).BeginInit();
             pnlEquipmentPage.SuspendLayout();
             pnlEquipmentForm.SuspendLayout();
             pnlEquipmentDetails.SuspendLayout();
@@ -211,15 +220,6 @@
             pnlBorrowedEquipment.SuspendLayout();
             pnlOverdueEquipment.SuspendLayout();
             pnlAdminProfilePage.SuspendLayout();
-            pnlHistoryPage.SuspendLayout();
-            pnlHistoryTable.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)dgvHistory).BeginInit();
-            pnlReturnsPage.SuspendLayout();
-            pnlReturnsTable.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)dgvReturns).BeginInit();
-            pnlBorrowersPage.SuspendLayout();
-            pnlBorrowersTable.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)dgvBorrowers).BeginInit();
             SuspendLayout();
             // 
             // pnlHeader
@@ -244,7 +244,7 @@
             lnkAdminProfile.LinkColor = Color.FromArgb(40, 107, 170);
             lnkAdminProfile.Location = new Point(1118, 32);
             lnkAdminProfile.Name = "lnkAdminProfile";
-            lnkAdminProfile.Size = new Size(116, 21);
+            lnkAdminProfile.Size = new Size(144, 28);
             lnkAdminProfile.TabIndex = 3;
             lnkAdminProfile.TabStop = true;
             lnkAdminProfile.Text = "Administrator";
@@ -260,6 +260,7 @@
             lblHeaderSubtitle.TabIndex = 1;
             lblHeaderSubtitle.Text = "Equipment Management System";
             lblHeaderSubtitle.TextAlign = ContentAlignment.MiddleLeft;
+            lblHeaderSubtitle.Click += lblHeaderSubtitle_Click_1;
             // 
             // lblLogo
             // 
@@ -417,6 +418,748 @@
             pnlContent.Size = new Size(1034, 787);
             pnlContent.TabIndex = 2;
             // 
+            // pnlReturnsPage
+            // 
+            pnlReturnsPage.Controls.Add(pnlReturnsTable);
+            pnlReturnsPage.Controls.Add(btnViewReturnDetails);
+            pnlReturnsPage.Controls.Add(btnProcessReturn);
+            pnlReturnsPage.Controls.Add(btnSearchReturns);
+            pnlReturnsPage.Controls.Add(cmbReturnStatus);
+            pnlReturnsPage.Controls.Add(txtSearchReturns);
+            pnlReturnsPage.Controls.Add(lblReturnsSubtitle);
+            pnlReturnsPage.Controls.Add(lblReturnsTitle);
+            pnlReturnsPage.Dock = DockStyle.Fill;
+            pnlReturnsPage.Location = new Point(0, 0);
+            pnlReturnsPage.Name = "pnlReturnsPage";
+            pnlReturnsPage.Size = new Size(1034, 787);
+            pnlReturnsPage.TabIndex = 9;
+            pnlReturnsPage.Visible = false;
+            // 
+            // pnlReturnsTable
+            // 
+            pnlReturnsTable.BackColor = Color.White;
+            pnlReturnsTable.BorderStyle = BorderStyle.FixedSingle;
+            pnlReturnsTable.Controls.Add(dgvReturns);
+            pnlReturnsTable.Controls.Add(lblReturnsTableTitle);
+            pnlReturnsTable.Location = new Point(30, 235);
+            pnlReturnsTable.Name = "pnlReturnsTable";
+            pnlReturnsTable.Size = new Size(1000, 530);
+            pnlReturnsTable.TabIndex = 7;
+            // 
+            // dgvReturns
+            // 
+            dgvReturns.AllowUserToAddRows = false;
+            dgvReturns.AllowUserToDeleteRows = false;
+            dgvReturns.AllowUserToResizeRows = false;
+            dgvReturns.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgvReturns.BackgroundColor = Color.FromArgb(245, 247, 250);
+            dgvReturns.BorderStyle = BorderStyle.None;
+            dataGridViewCellStyle1.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle1.BackColor = Color.FromArgb(21, 43, 68);
+            dataGridViewCellStyle1.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle1.ForeColor = Color.White;
+            dataGridViewCellStyle1.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle1.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle1.WrapMode = DataGridViewTriState.True;
+            dgvReturns.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
+            dgvReturns.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgvReturns.Columns.AddRange(new DataGridViewColumn[] { colReturnBorrowingID, colReturnBorrowerNumber, colReturnBorrowerName, colReturnEquipment, colReturnBorrowDate, colReturnDueDate, colReturnDate, colReturnStatus, colReturnCondition });
+            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = Color.White;
+            dataGridViewCellStyle2.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle2.ForeColor = Color.FromArgb(45, 55, 70);
+            dataGridViewCellStyle2.SelectionBackColor = Color.FromArgb(220, 235, 250);
+            dataGridViewCellStyle2.SelectionForeColor = Color.FromArgb(21, 43, 68);
+            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.False;
+            dgvReturns.DefaultCellStyle = dataGridViewCellStyle2;
+            dgvReturns.EnableHeadersVisualStyles = false;
+            dgvReturns.Location = new Point(20, 65);
+            dgvReturns.Name = "dgvReturns";
+            dgvReturns.ReadOnly = true;
+            dgvReturns.RowHeadersVisible = false;
+            dgvReturns.RowHeadersWidth = 51;
+            dgvReturns.RowTemplate.Height = 40;
+            dgvReturns.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgvReturns.Size = new Size(959, 445);
+            dgvReturns.TabIndex = 1;
+            // 
+            // colReturnBorrowingID
+            // 
+            colReturnBorrowingID.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+            colReturnBorrowingID.HeaderText = "Borrowing ID";
+            colReturnBorrowingID.MinimumWidth = 6;
+            colReturnBorrowingID.Name = "colReturnBorrowingID";
+            colReturnBorrowingID.ReadOnly = true;
+            colReturnBorrowingID.SortMode = DataGridViewColumnSortMode.NotSortable;
+            // 
+            // colReturnBorrowerNumber
+            // 
+            colReturnBorrowerNumber.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+            colReturnBorrowerNumber.HeaderText = "Borrower Number";
+            colReturnBorrowerNumber.MinimumWidth = 6;
+            colReturnBorrowerNumber.Name = "colReturnBorrowerNumber";
+            colReturnBorrowerNumber.ReadOnly = true;
+            colReturnBorrowerNumber.SortMode = DataGridViewColumnSortMode.NotSortable;
+            // 
+            // colReturnBorrowerName
+            // 
+            colReturnBorrowerName.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+            colReturnBorrowerName.HeaderText = "Borrower Name";
+            colReturnBorrowerName.MinimumWidth = 6;
+            colReturnBorrowerName.Name = "colReturnBorrowerName";
+            colReturnBorrowerName.ReadOnly = true;
+            colReturnBorrowerName.SortMode = DataGridViewColumnSortMode.NotSortable;
+            // 
+            // colReturnEquipment
+            // 
+            colReturnEquipment.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+            colReturnEquipment.HeaderText = "Equipment";
+            colReturnEquipment.MinimumWidth = 6;
+            colReturnEquipment.Name = "colReturnEquipment";
+            colReturnEquipment.ReadOnly = true;
+            colReturnEquipment.SortMode = DataGridViewColumnSortMode.NotSortable;
+            // 
+            // colReturnBorrowDate
+            // 
+            colReturnBorrowDate.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+            colReturnBorrowDate.HeaderText = "Borrow Date";
+            colReturnBorrowDate.MinimumWidth = 6;
+            colReturnBorrowDate.Name = "colReturnBorrowDate";
+            colReturnBorrowDate.ReadOnly = true;
+            colReturnBorrowDate.SortMode = DataGridViewColumnSortMode.NotSortable;
+            // 
+            // colReturnDueDate
+            // 
+            colReturnDueDate.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+            colReturnDueDate.HeaderText = "Due Date";
+            colReturnDueDate.MinimumWidth = 6;
+            colReturnDueDate.Name = "colReturnDueDate";
+            colReturnDueDate.ReadOnly = true;
+            colReturnDueDate.SortMode = DataGridViewColumnSortMode.NotSortable;
+            // 
+            // colReturnDate
+            // 
+            colReturnDate.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+            colReturnDate.HeaderText = "Return Date";
+            colReturnDate.MinimumWidth = 6;
+            colReturnDate.Name = "colReturnDate";
+            colReturnDate.ReadOnly = true;
+            colReturnDate.SortMode = DataGridViewColumnSortMode.NotSortable;
+            // 
+            // colReturnStatus
+            // 
+            colReturnStatus.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+            colReturnStatus.HeaderText = "Return Status";
+            colReturnStatus.MinimumWidth = 6;
+            colReturnStatus.Name = "colReturnStatus";
+            colReturnStatus.ReadOnly = true;
+            colReturnStatus.SortMode = DataGridViewColumnSortMode.NotSortable;
+            // 
+            // colReturnCondition
+            // 
+            colReturnCondition.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+            colReturnCondition.HeaderText = "Equipment Condition";
+            colReturnCondition.MinimumWidth = 6;
+            colReturnCondition.Name = "colReturnCondition";
+            colReturnCondition.ReadOnly = true;
+            colReturnCondition.SortMode = DataGridViewColumnSortMode.NotSortable;
+            // 
+            // lblReturnsTableTitle
+            // 
+            lblReturnsTableTitle.BackColor = Color.Transparent;
+            lblReturnsTableTitle.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblReturnsTableTitle.ForeColor = Color.DarkSlateGray;
+            lblReturnsTableTitle.Location = new Point(25, 20);
+            lblReturnsTableTitle.Name = "lblReturnsTableTitle";
+            lblReturnsTableTitle.Size = new Size(450, 30);
+            lblReturnsTableTitle.TabIndex = 0;
+            lblReturnsTableTitle.Text = "Borrowing and Return Records";
+            // 
+            // btnViewReturnDetails
+            // 
+            btnViewReturnDetails.BackColor = Color.FromArgb(40, 107, 170);
+            btnViewReturnDetails.Cursor = Cursors.Hand;
+            btnViewReturnDetails.FlatAppearance.BorderSize = 0;
+            btnViewReturnDetails.FlatStyle = FlatStyle.Flat;
+            btnViewReturnDetails.Font = new Font("Segoe UI", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnViewReturnDetails.ForeColor = Color.White;
+            btnViewReturnDetails.Location = new Point(205, 175);
+            btnViewReturnDetails.Name = "btnViewReturnDetails";
+            btnViewReturnDetails.Size = new Size(130, 40);
+            btnViewReturnDetails.TabIndex = 6;
+            btnViewReturnDetails.Text = "View Details";
+            btnViewReturnDetails.UseVisualStyleBackColor = false;
+            // 
+            // btnProcessReturn
+            // 
+            btnProcessReturn.BackColor = Color.FromArgb(40, 145, 100);
+            btnProcessReturn.Cursor = Cursors.Hand;
+            btnProcessReturn.FlatAppearance.BorderSize = 0;
+            btnProcessReturn.FlatStyle = FlatStyle.Flat;
+            btnProcessReturn.Font = new Font("Segoe UI", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnProcessReturn.ForeColor = Color.White;
+            btnProcessReturn.Location = new Point(30, 175);
+            btnProcessReturn.Name = "btnProcessReturn";
+            btnProcessReturn.Size = new Size(160, 40);
+            btnProcessReturn.TabIndex = 5;
+            btnProcessReturn.Text = "Process Return";
+            btnProcessReturn.UseVisualStyleBackColor = false;
+            // 
+            // btnSearchReturns
+            // 
+            btnSearchReturns.BackColor = Color.FromArgb(40, 107, 170);
+            btnSearchReturns.Cursor = Cursors.Hand;
+            btnSearchReturns.FlatAppearance.BorderSize = 0;
+            btnSearchReturns.FlatStyle = FlatStyle.Flat;
+            btnSearchReturns.Font = new Font("Segoe UI", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnSearchReturns.ForeColor = Color.White;
+            btnSearchReturns.Location = new Point(550, 115);
+            btnSearchReturns.Name = "btnSearchReturns";
+            btnSearchReturns.Size = new Size(100, 38);
+            btnSearchReturns.TabIndex = 4;
+            btnSearchReturns.Text = "Search";
+            btnSearchReturns.UseVisualStyleBackColor = false;
+            // 
+            // cmbReturnStatus
+            // 
+            cmbReturnStatus.BackColor = Color.White;
+            cmbReturnStatus.DropDownStyle = ComboBoxStyle.DropDownList;
+            cmbReturnStatus.ForeColor = Color.FromArgb(51, 51, 51);
+            cmbReturnStatus.FormattingEnabled = true;
+            cmbReturnStatus.Items.AddRange(new object[] { "Returned", "", "", "", "Returned with Damage", "", "", "", "Incomplete Return" });
+            cmbReturnStatus.Location = new Point(345, 115);
+            cmbReturnStatus.Name = "cmbReturnStatus";
+            cmbReturnStatus.Size = new Size(190, 29);
+            cmbReturnStatus.TabIndex = 3;
+            // 
+            // txtSearchReturns
+            // 
+            txtSearchReturns.BackColor = Color.White;
+            txtSearchReturns.ForeColor = Color.LightGray;
+            txtSearchReturns.Location = new Point(30, 115);
+            txtSearchReturns.Name = "txtSearchReturns";
+            txtSearchReturns.Size = new Size(300, 29);
+            txtSearchReturns.TabIndex = 2;
+            txtSearchReturns.Text = "Borrower ID";
+            // 
+            // lblReturnsSubtitle
+            // 
+            lblReturnsSubtitle.BackColor = Color.Transparent;
+            lblReturnsSubtitle.ForeColor = Color.DimGray;
+            lblReturnsSubtitle.Location = new Point(33, 75);
+            lblReturnsSubtitle.Name = "lblReturnsSubtitle";
+            lblReturnsSubtitle.Size = new Size(750, 25);
+            lblReturnsSubtitle.TabIndex = 1;
+            lblReturnsSubtitle.Text = "Review borrowed equipment and process returned items.";
+            // 
+            // lblReturnsTitle
+            // 
+            lblReturnsTitle.BackColor = Color.Transparent;
+            lblReturnsTitle.Font = new Font("Segoe UI", 20.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblReturnsTitle.ForeColor = Color.DarkSlateGray;
+            lblReturnsTitle.Location = new Point(30, 25);
+            lblReturnsTitle.Name = "lblReturnsTitle";
+            lblReturnsTitle.Size = new Size(500, 45);
+            lblReturnsTitle.TabIndex = 0;
+            lblReturnsTitle.Text = "Returns Management";
+            // 
+            // pnlHistoryPage
+            // 
+            pnlHistoryPage.Controls.Add(pnlHistoryTable);
+            pnlHistoryPage.Controls.Add(btnClearHistory);
+            pnlHistoryPage.Controls.Add(btnViewHistoryDetails);
+            pnlHistoryPage.Controls.Add(btnSearchHistory);
+            pnlHistoryPage.Controls.Add(dtpHistoryDate);
+            pnlHistoryPage.Controls.Add(cmbHistoryType);
+            pnlHistoryPage.Controls.Add(txtSearchHistory);
+            pnlHistoryPage.Controls.Add(lblHistorySubtitle);
+            pnlHistoryPage.Controls.Add(lblHistoryTitle);
+            pnlHistoryPage.Dock = DockStyle.Fill;
+            pnlHistoryPage.Location = new Point(0, 0);
+            pnlHistoryPage.Name = "pnlHistoryPage";
+            pnlHistoryPage.Size = new Size(1034, 787);
+            pnlHistoryPage.TabIndex = 10;
+            pnlHistoryPage.Visible = false;
+            // 
+            // pnlHistoryTable
+            // 
+            pnlHistoryTable.BackColor = Color.White;
+            pnlHistoryTable.BorderStyle = BorderStyle.FixedSingle;
+            pnlHistoryTable.Controls.Add(dgvHistory);
+            pnlHistoryTable.Controls.Add(lblHistoryTableTitle);
+            pnlHistoryTable.Location = new Point(30, 235);
+            pnlHistoryTable.Name = "pnlHistoryTable";
+            pnlHistoryTable.Size = new Size(980, 520);
+            pnlHistoryTable.TabIndex = 8;
+            // 
+            // dgvHistory
+            // 
+            dgvHistory.AllowUserToAddRows = false;
+            dgvHistory.AllowUserToDeleteRows = false;
+            dgvHistory.AllowUserToResizeColumns = false;
+            dgvHistory.AllowUserToResizeRows = false;
+            dataGridViewCellStyle3.BackColor = Color.FromArgb(245, 247, 250);
+            dgvHistory.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle3;
+            dgvHistory.BackgroundColor = Color.White;
+            dgvHistory.BorderStyle = BorderStyle.None;
+            dgvHistory.ClipboardCopyMode = DataGridViewClipboardCopyMode.EnableAlwaysIncludeHeaderText;
+            dataGridViewCellStyle4.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle4.BackColor = Color.FromArgb(21, 43, 68);
+            dataGridViewCellStyle4.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle4.ForeColor = Color.White;
+            dataGridViewCellStyle4.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle4.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle4.WrapMode = DataGridViewTriState.True;
+            dgvHistory.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle4;
+            dgvHistory.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgvHistory.Columns.AddRange(new DataGridViewColumn[] { colHistoryID, colHistoryBorrowerNumber, colHistoryBorrowerName, colHistoryEquipment, colHistoryType, colHistoryDate, colHistoryDueDate, colHistoryStatus });
+            dgvHistory.Location = new Point(20, 65);
+            dgvHistory.MultiSelect = false;
+            dgvHistory.Name = "dgvHistory";
+            dgvHistory.ReadOnly = true;
+            dgvHistory.RowHeadersWidth = 51;
+            dgvHistory.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgvHistory.Size = new Size(930, 430);
+            dgvHistory.TabIndex = 1;
+            // 
+            // colHistoryID
+            // 
+            colHistoryID.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+            colHistoryID.HeaderText = "Transaction ID";
+            colHistoryID.MinimumWidth = 6;
+            colHistoryID.Name = "colHistoryID";
+            colHistoryID.ReadOnly = true;
+            colHistoryID.SortMode = DataGridViewColumnSortMode.NotSortable;
+            // 
+            // colHistoryBorrowerNumber
+            // 
+            colHistoryBorrowerNumber.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+            colHistoryBorrowerNumber.HeaderText = "Borrower Number";
+            colHistoryBorrowerNumber.MinimumWidth = 6;
+            colHistoryBorrowerNumber.Name = "colHistoryBorrowerNumber";
+            colHistoryBorrowerNumber.ReadOnly = true;
+            colHistoryBorrowerNumber.SortMode = DataGridViewColumnSortMode.NotSortable;
+            // 
+            // colHistoryBorrowerName
+            // 
+            colHistoryBorrowerName.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+            colHistoryBorrowerName.HeaderText = "Borrower Name";
+            colHistoryBorrowerName.MinimumWidth = 6;
+            colHistoryBorrowerName.Name = "colHistoryBorrowerName";
+            colHistoryBorrowerName.ReadOnly = true;
+            colHistoryBorrowerName.SortMode = DataGridViewColumnSortMode.NotSortable;
+            // 
+            // colHistoryEquipment
+            // 
+            colHistoryEquipment.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+            colHistoryEquipment.HeaderText = "Equipment";
+            colHistoryEquipment.MinimumWidth = 6;
+            colHistoryEquipment.Name = "colHistoryEquipment";
+            colHistoryEquipment.ReadOnly = true;
+            colHistoryEquipment.SortMode = DataGridViewColumnSortMode.NotSortable;
+            // 
+            // colHistoryType
+            // 
+            colHistoryType.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+            colHistoryType.HeaderText = "Transaction Type";
+            colHistoryType.MinimumWidth = 6;
+            colHistoryType.Name = "colHistoryType";
+            colHistoryType.ReadOnly = true;
+            colHistoryType.SortMode = DataGridViewColumnSortMode.NotSortable;
+            // 
+            // colHistoryDate
+            // 
+            colHistoryDate.HeaderText = "Transaction Date";
+            colHistoryDate.MinimumWidth = 6;
+            colHistoryDate.Name = "colHistoryDate";
+            colHistoryDate.ReadOnly = true;
+            colHistoryDate.SortMode = DataGridViewColumnSortMode.NotSortable;
+            colHistoryDate.Width = 125;
+            // 
+            // colHistoryDueDate
+            // 
+            colHistoryDueDate.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+            colHistoryDueDate.HeaderText = "Due Date";
+            colHistoryDueDate.MinimumWidth = 6;
+            colHistoryDueDate.Name = "colHistoryDueDate";
+            colHistoryDueDate.ReadOnly = true;
+            colHistoryDueDate.SortMode = DataGridViewColumnSortMode.NotSortable;
+            // 
+            // colHistoryStatus
+            // 
+            colHistoryStatus.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+            colHistoryStatus.HeaderText = "Status";
+            colHistoryStatus.MinimumWidth = 6;
+            colHistoryStatus.Name = "colHistoryStatus";
+            colHistoryStatus.ReadOnly = true;
+            colHistoryStatus.SortMode = DataGridViewColumnSortMode.NotSortable;
+            // 
+            // lblHistoryTableTitle
+            // 
+            lblHistoryTableTitle.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblHistoryTableTitle.ForeColor = Color.DarkSlateGray;
+            lblHistoryTableTitle.Location = new Point(25, 20);
+            lblHistoryTableTitle.Name = "lblHistoryTableTitle";
+            lblHistoryTableTitle.Size = new Size(450, 30);
+            lblHistoryTableTitle.TabIndex = 0;
+            lblHistoryTableTitle.Text = "Transaction History";
+            // 
+            // btnClearHistory
+            // 
+            btnClearHistory.BackColor = Color.FromArgb(100, 110, 120);
+            btnClearHistory.Cursor = Cursors.Hand;
+            btnClearHistory.FlatAppearance.BorderSize = 0;
+            btnClearHistory.FlatStyle = FlatStyle.Flat;
+            btnClearHistory.Font = new Font("Segoe UI", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnClearHistory.ForeColor = Color.White;
+            btnClearHistory.Location = new Point(175, 175);
+            btnClearHistory.Name = "btnClearHistory";
+            btnClearHistory.Size = new Size(130, 40);
+            btnClearHistory.TabIndex = 7;
+            btnClearHistory.Text = "Clear Filters";
+            btnClearHistory.UseVisualStyleBackColor = false;
+            // 
+            // btnViewHistoryDetails
+            // 
+            btnViewHistoryDetails.BackColor = Color.FromArgb(40, 107, 170);
+            btnViewHistoryDetails.Cursor = Cursors.Hand;
+            btnViewHistoryDetails.FlatAppearance.BorderSize = 0;
+            btnViewHistoryDetails.FlatStyle = FlatStyle.Flat;
+            btnViewHistoryDetails.Font = new Font("Segoe UI", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnViewHistoryDetails.ForeColor = Color.White;
+            btnViewHistoryDetails.Location = new Point(30, 175);
+            btnViewHistoryDetails.Name = "btnViewHistoryDetails";
+            btnViewHistoryDetails.Size = new Size(130, 40);
+            btnViewHistoryDetails.TabIndex = 6;
+            btnViewHistoryDetails.Text = "View Details";
+            btnViewHistoryDetails.UseVisualStyleBackColor = false;
+            // 
+            // btnSearchHistory
+            // 
+            btnSearchHistory.BackColor = Color.FromArgb(40, 107, 170);
+            btnSearchHistory.Cursor = Cursors.Hand;
+            btnSearchHistory.FlatAppearance.BorderSize = 0;
+            btnSearchHistory.FlatStyle = FlatStyle.Flat;
+            btnSearchHistory.Font = new Font("Segoe UI", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnSearchHistory.ForeColor = Color.White;
+            btnSearchHistory.Location = new Point(745, 115);
+            btnSearchHistory.Name = "btnSearchHistory";
+            btnSearchHistory.Size = new Size(100, 38);
+            btnSearchHistory.TabIndex = 5;
+            btnSearchHistory.Text = "Search";
+            btnSearchHistory.UseVisualStyleBackColor = false;
+            // 
+            // dtpHistoryDate
+            // 
+            dtpHistoryDate.Format = DateTimePickerFormat.Short;
+            dtpHistoryDate.Location = new Point(550, 115);
+            dtpHistoryDate.Name = "dtpHistoryDate";
+            dtpHistoryDate.Size = new Size(180, 29);
+            dtpHistoryDate.TabIndex = 4;
+            // 
+            // cmbHistoryType
+            // 
+            cmbHistoryType.BackColor = Color.White;
+            cmbHistoryType.DropDownStyle = ComboBoxStyle.DropDownList;
+            cmbHistoryType.FormattingEnabled = true;
+            cmbHistoryType.Items.AddRange(new object[] { "All Transactions", "", "", "", "Borrow", "", "", "", "Return" });
+            cmbHistoryType.Location = new Point(345, 115);
+            cmbHistoryType.Name = "cmbHistoryType";
+            cmbHistoryType.Size = new Size(190, 29);
+            cmbHistoryType.TabIndex = 3;
+            // 
+            // txtSearchHistory
+            // 
+            txtSearchHistory.BackColor = Color.White;
+            txtSearchHistory.ForeColor = Color.LightGray;
+            txtSearchHistory.Location = new Point(30, 115);
+            txtSearchHistory.Name = "txtSearchHistory";
+            txtSearchHistory.Size = new Size(300, 29);
+            txtSearchHistory.TabIndex = 2;
+            txtSearchHistory.Text = "Borrower ID";
+            // 
+            // lblHistorySubtitle
+            // 
+            lblHistorySubtitle.BackColor = Color.Transparent;
+            lblHistorySubtitle.ForeColor = Color.DimGray;
+            lblHistorySubtitle.Location = new Point(33, 75);
+            lblHistorySubtitle.Name = "lblHistorySubtitle";
+            lblHistorySubtitle.Size = new Size(800, 25);
+            lblHistorySubtitle.TabIndex = 1;
+            lblHistorySubtitle.Text = "Search and review previous borrowing and return transactions.";
+            // 
+            // lblHistoryTitle
+            // 
+            lblHistoryTitle.BackColor = Color.Transparent;
+            lblHistoryTitle.Font = new Font("Segoe UI", 21.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblHistoryTitle.ForeColor = Color.DarkSlateGray;
+            lblHistoryTitle.Location = new Point(30, 25);
+            lblHistoryTitle.Name = "lblHistoryTitle";
+            lblHistoryTitle.Size = new Size(500, 45);
+            lblHistoryTitle.TabIndex = 0;
+            lblHistoryTitle.Text = "Search && History";
+            // 
+            // pnlBorrowersPage
+            // 
+            pnlBorrowersPage.Controls.Add(pnlBorrowersTable);
+            pnlBorrowersPage.Controls.Add(btnDeleteBorrower);
+            pnlBorrowersPage.Controls.Add(btnEditBorrower);
+            pnlBorrowersPage.Controls.Add(btnAddBorrower);
+            pnlBorrowersPage.Controls.Add(btnSearchBorrowers);
+            pnlBorrowersPage.Controls.Add(cmbBorrowerStatus);
+            pnlBorrowersPage.Controls.Add(cmbBorrowerType);
+            pnlBorrowersPage.Controls.Add(txtSearchBorrowers);
+            pnlBorrowersPage.Controls.Add(lblBorrowersSubtitle);
+            pnlBorrowersPage.Controls.Add(lblBorrowersTitle);
+            pnlBorrowersPage.Dock = DockStyle.Fill;
+            pnlBorrowersPage.Location = new Point(0, 0);
+            pnlBorrowersPage.Name = "pnlBorrowersPage";
+            pnlBorrowersPage.Size = new Size(1034, 787);
+            pnlBorrowersPage.TabIndex = 8;
+            pnlBorrowersPage.Visible = false;
+            // 
+            // pnlBorrowersTable
+            // 
+            pnlBorrowersTable.BackColor = Color.White;
+            pnlBorrowersTable.BorderStyle = BorderStyle.FixedSingle;
+            pnlBorrowersTable.Controls.Add(dgvBorrowers);
+            pnlBorrowersTable.Controls.Add(lblBorrowersTableTitle);
+            pnlBorrowersTable.Location = new Point(30, 235);
+            pnlBorrowersTable.Name = "pnlBorrowersTable";
+            pnlBorrowersTable.Size = new Size(991, 519);
+            pnlBorrowersTable.TabIndex = 11;
+            // 
+            // dgvBorrowers
+            // 
+            dgvBorrowers.AllowUserToAddRows = false;
+            dgvBorrowers.AllowUserToDeleteRows = false;
+            dgvBorrowers.AllowUserToResizeColumns = false;
+            dataGridViewCellStyle5.BackColor = Color.FromArgb(245, 247, 250);
+            dgvBorrowers.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle5;
+            dgvBorrowers.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgvBorrowers.BackgroundColor = Color.White;
+            dgvBorrowers.BorderStyle = BorderStyle.None;
+            dataGridViewCellStyle6.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle6.BackColor = Color.FromArgb(21, 43, 68);
+            dataGridViewCellStyle6.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle6.ForeColor = Color.White;
+            dataGridViewCellStyle6.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle6.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle6.WrapMode = DataGridViewTriState.True;
+            dgvBorrowers.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle6;
+            dgvBorrowers.ColumnHeadersHeight = 45;
+            dgvBorrowers.Columns.AddRange(new DataGridViewColumn[] { colBorrowerID, colDepartmentCourse, colContactNumber, colBorrowerStatus, colBorrowerType, colBorrowerNumber, colBorrowerName });
+            dataGridViewCellStyle7.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle7.BackColor = Color.White;
+            dataGridViewCellStyle7.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle7.ForeColor = Color.FromArgb(45, 55, 70);
+            dataGridViewCellStyle7.SelectionBackColor = Color.FromArgb(220, 235, 250);
+            dataGridViewCellStyle7.SelectionForeColor = Color.FromArgb(21, 43, 68);
+            dataGridViewCellStyle7.WrapMode = DataGridViewTriState.False;
+            dgvBorrowers.DefaultCellStyle = dataGridViewCellStyle7;
+            dgvBorrowers.EnableHeadersVisualStyles = false;
+            dgvBorrowers.Location = new Point(20, 65);
+            dgvBorrowers.MultiSelect = false;
+            dgvBorrowers.Name = "dgvBorrowers";
+            dgvBorrowers.ReadOnly = true;
+            dgvBorrowers.RowHeadersVisible = false;
+            dgvBorrowers.RowHeadersWidth = 51;
+            dgvBorrowers.RowHeadersWidthSizeMode = DataGridViewRowHeadersWidthSizeMode.DisableResizing;
+            dgvBorrowers.RowTemplate.Height = 40;
+            dgvBorrowers.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgvBorrowers.Size = new Size(955, 427);
+            dgvBorrowers.TabIndex = 1;
+            // 
+            // colBorrowerID
+            // 
+            colBorrowerID.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+            colBorrowerID.HeaderText = "Borrower ID";
+            colBorrowerID.MinimumWidth = 6;
+            colBorrowerID.Name = "colBorrowerID";
+            colBorrowerID.ReadOnly = true;
+            colBorrowerID.SortMode = DataGridViewColumnSortMode.NotSortable;
+            // 
+            // colDepartmentCourse
+            // 
+            colDepartmentCourse.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+            colDepartmentCourse.HeaderText = "Department / Course";
+            colDepartmentCourse.MinimumWidth = 6;
+            colDepartmentCourse.Name = "colDepartmentCourse";
+            colDepartmentCourse.ReadOnly = true;
+            colDepartmentCourse.SortMode = DataGridViewColumnSortMode.NotSortable;
+            // 
+            // colContactNumber
+            // 
+            colContactNumber.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+            colContactNumber.HeaderText = "Contact Number";
+            colContactNumber.MinimumWidth = 6;
+            colContactNumber.Name = "colContactNumber";
+            colContactNumber.ReadOnly = true;
+            colContactNumber.SortMode = DataGridViewColumnSortMode.NotSortable;
+            // 
+            // colBorrowerStatus
+            // 
+            colBorrowerStatus.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+            colBorrowerStatus.HeaderText = "Account Status";
+            colBorrowerStatus.MinimumWidth = 6;
+            colBorrowerStatus.Name = "colBorrowerStatus";
+            colBorrowerStatus.ReadOnly = true;
+            colBorrowerStatus.SortMode = DataGridViewColumnSortMode.NotSortable;
+            // 
+            // colBorrowerType
+            // 
+            colBorrowerType.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+            colBorrowerType.HeaderText = "Borrower Type";
+            colBorrowerType.MinimumWidth = 6;
+            colBorrowerType.Name = "colBorrowerType";
+            colBorrowerType.ReadOnly = true;
+            colBorrowerType.SortMode = DataGridViewColumnSortMode.NotSortable;
+            // 
+            // colBorrowerNumber
+            // 
+            colBorrowerNumber.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+            colBorrowerNumber.HeaderText = "Borrower Number";
+            colBorrowerNumber.MinimumWidth = 6;
+            colBorrowerNumber.Name = "colBorrowerNumber";
+            colBorrowerNumber.ReadOnly = true;
+            colBorrowerNumber.SortMode = DataGridViewColumnSortMode.NotSortable;
+            // 
+            // colBorrowerName
+            // 
+            colBorrowerName.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+            colBorrowerName.HeaderText = "Full Name";
+            colBorrowerName.MinimumWidth = 6;
+            colBorrowerName.Name = "colBorrowerName";
+            colBorrowerName.ReadOnly = true;
+            colBorrowerName.SortMode = DataGridViewColumnSortMode.NotSortable;
+            // 
+            // lblBorrowersTableTitle
+            // 
+            lblBorrowersTableTitle.BackColor = Color.Transparent;
+            lblBorrowersTableTitle.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblBorrowersTableTitle.ForeColor = Color.DarkSlateGray;
+            lblBorrowersTableTitle.Location = new Point(25, 20);
+            lblBorrowersTableTitle.Name = "lblBorrowersTableTitle";
+            lblBorrowersTableTitle.Size = new Size(400, 30);
+            lblBorrowersTableTitle.TabIndex = 0;
+            lblBorrowersTableTitle.Text = "Registered Borrowers";
+            // 
+            // btnDeleteBorrower
+            // 
+            btnDeleteBorrower.BackColor = Color.FromArgb(190, 65, 65);
+            btnDeleteBorrower.Cursor = Cursors.Hand;
+            btnDeleteBorrower.FlatAppearance.BorderSize = 0;
+            btnDeleteBorrower.FlatStyle = FlatStyle.Flat;
+            btnDeleteBorrower.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnDeleteBorrower.ForeColor = Color.White;
+            btnDeleteBorrower.Location = new Point(330, 175);
+            btnDeleteBorrower.Name = "btnDeleteBorrower";
+            btnDeleteBorrower.Size = new Size(110, 40);
+            btnDeleteBorrower.TabIndex = 10;
+            btnDeleteBorrower.Text = "Delete";
+            btnDeleteBorrower.UseVisualStyleBackColor = false;
+            // 
+            // btnEditBorrower
+            // 
+            btnEditBorrower.BackColor = Color.FromArgb(40, 107, 170);
+            btnEditBorrower.Cursor = Cursors.Hand;
+            btnEditBorrower.FlatAppearance.BorderSize = 0;
+            btnEditBorrower.FlatStyle = FlatStyle.Flat;
+            btnEditBorrower.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnEditBorrower.ForeColor = Color.White;
+            btnEditBorrower.Location = new Point(205, 175);
+            btnEditBorrower.Name = "btnEditBorrower";
+            btnEditBorrower.Size = new Size(110, 40);
+            btnEditBorrower.TabIndex = 9;
+            btnEditBorrower.Text = "Edit";
+            btnEditBorrower.UseVisualStyleBackColor = false;
+            // 
+            // btnAddBorrower
+            // 
+            btnAddBorrower.BackColor = Color.FromArgb(40, 145, 100);
+            btnAddBorrower.Cursor = Cursors.Hand;
+            btnAddBorrower.FlatAppearance.BorderSize = 0;
+            btnAddBorrower.FlatStyle = FlatStyle.Flat;
+            btnAddBorrower.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnAddBorrower.ForeColor = Color.White;
+            btnAddBorrower.Location = new Point(30, 175);
+            btnAddBorrower.Name = "btnAddBorrower";
+            btnAddBorrower.Size = new Size(160, 40);
+            btnAddBorrower.TabIndex = 8;
+            btnAddBorrower.Text = "+ Add Borrower";
+            btnAddBorrower.UseVisualStyleBackColor = false;
+            btnAddBorrower.Click += btnBorrowers_Click;
+            // 
+            // btnSearchBorrowers
+            // 
+            btnSearchBorrowers.BackColor = Color.FromArgb(40, 107, 170);
+            btnSearchBorrowers.Cursor = Cursors.Hand;
+            btnSearchBorrowers.FlatAppearance.BorderSize = 0;
+            btnSearchBorrowers.FlatStyle = FlatStyle.Flat;
+            btnSearchBorrowers.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnSearchBorrowers.ForeColor = Color.White;
+            btnSearchBorrowers.Location = new Point(715, 115);
+            btnSearchBorrowers.Name = "btnSearchBorrowers";
+            btnSearchBorrowers.Size = new Size(100, 38);
+            btnSearchBorrowers.TabIndex = 7;
+            btnSearchBorrowers.Text = "Search";
+            btnSearchBorrowers.UseVisualStyleBackColor = false;
+            // 
+            // cmbBorrowerStatus
+            // 
+            cmbBorrowerStatus.BackColor = Color.White;
+            cmbBorrowerStatus.DropDownStyle = ComboBoxStyle.DropDownList;
+            cmbBorrowerStatus.ForeColor = Color.FromArgb(51, 51, 51);
+            cmbBorrowerStatus.FormattingEnabled = true;
+            cmbBorrowerStatus.Items.AddRange(new object[] { "All Statuses", "", "", "", "Active", "", "", "", "Inactive" });
+            cmbBorrowerStatus.Location = new Point(540, 115);
+            cmbBorrowerStatus.Name = "cmbBorrowerStatus";
+            cmbBorrowerStatus.Size = new Size(160, 29);
+            cmbBorrowerStatus.TabIndex = 6;
+            // 
+            // cmbBorrowerType
+            // 
+            cmbBorrowerType.BackColor = Color.White;
+            cmbBorrowerType.DropDownStyle = ComboBoxStyle.DropDownList;
+            cmbBorrowerType.ForeColor = Color.FromArgb(51, 51, 51);
+            cmbBorrowerType.FormattingEnabled = true;
+            cmbBorrowerType.Items.AddRange(new object[] { "All Types", "", "", "", "Student", "", "", "", "Faculty", "", "", "", "Staff" });
+            cmbBorrowerType.Location = new Point(345, 115);
+            cmbBorrowerType.Name = "cmbBorrowerType";
+            cmbBorrowerType.Size = new Size(180, 29);
+            cmbBorrowerType.TabIndex = 5;
+            // 
+            // txtSearchBorrowers
+            // 
+            txtSearchBorrowers.BackColor = Color.White;
+            txtSearchBorrowers.ForeColor = Color.LightGray;
+            txtSearchBorrowers.Location = new Point(30, 115);
+            txtSearchBorrowers.Name = "txtSearchBorrowers";
+            txtSearchBorrowers.Size = new Size(300, 29);
+            txtSearchBorrowers.TabIndex = 3;
+            txtSearchBorrowers.Text = "Borrower ID";
+            // 
+            // lblBorrowersSubtitle
+            // 
+            lblBorrowersSubtitle.BackColor = Color.Transparent;
+            lblBorrowersSubtitle.ForeColor = Color.DimGray;
+            lblBorrowersSubtitle.Location = new Point(33, 75);
+            lblBorrowersSubtitle.Name = "lblBorrowersSubtitle";
+            lblBorrowersSubtitle.Size = new Size(700, 25);
+            lblBorrowersSubtitle.TabIndex = 4;
+            lblBorrowersSubtitle.Text = "Manage people who borrow equipment and their information.";
+            // 
+            // lblBorrowersTitle
+            // 
+            lblBorrowersTitle.BackColor = Color.Transparent;
+            lblBorrowersTitle.Font = new Font("Segoe UI", 20.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblBorrowersTitle.ForeColor = Color.DarkSlateGray;
+            lblBorrowersTitle.Location = new Point(30, 25);
+            lblBorrowersTitle.Name = "lblBorrowersTitle";
+            lblBorrowersTitle.Size = new Size(500, 45);
+            lblBorrowersTitle.TabIndex = 3;
+            lblBorrowersTitle.Text = "Borrowers Management";
+            // 
             // pnlEquipmentPage
             // 
             pnlEquipmentPage.AutoScroll = true;
@@ -529,7 +1272,7 @@
             cmbEditEquipmentStatus.FormattingEnabled = true;
             cmbEditEquipmentStatus.Location = new Point(30, 300);
             cmbEditEquipmentStatus.Name = "cmbEditEquipmentStatus";
-            cmbEditEquipmentStatus.Size = new Size(520, 25);
+            cmbEditEquipmentStatus.Size = new Size(520, 29);
             cmbEditEquipmentStatus.TabIndex = 8;
             // 
             // lblStatus
@@ -549,7 +1292,7 @@
             numEditEquipmentQuantity.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
             numEditEquipmentQuantity.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
             numEditEquipmentQuantity.Name = "numEditEquipmentQuantity";
-            numEditEquipmentQuantity.Size = new Size(340, 25);
+            numEditEquipmentQuantity.Size = new Size(340, 29);
             numEditEquipmentQuantity.TabIndex = 6;
             numEditEquipmentQuantity.Value = new decimal(new int[] { 1, 0, 0, 0 });
             // 
@@ -573,7 +1316,7 @@
             cmbEditEquipmentCategory.Items.AddRange(new object[] { "Laptop", "", "", "", "Desktop Computer", "", "", "", "Monitor", "", "", "", "Keyboard", "", "", "", "Mouse", "", "", "", "Printer", "", "", "", "Projector", "", "", "", "Speaker", "", "", "", "Microphone", "", "", "", "Extension Cord", "", "", "", "Other" });
             cmbEditEquipmentCategory.Location = new Point(30, 200);
             cmbEditEquipmentCategory.Name = "cmbEditEquipmentCategory";
-            cmbEditEquipmentCategory.Size = new Size(520, 25);
+            cmbEditEquipmentCategory.Size = new Size(520, 29);
             cmbEditEquipmentCategory.TabIndex = 4;
             // 
             // lblCategory
@@ -593,7 +1336,7 @@
             txtEditEquipmentName.ForeColor = Color.FromArgb(51, 51, 51);
             txtEditEquipmentName.Location = new Point(30, 105);
             txtEditEquipmentName.Name = "txtEditEquipmentName";
-            txtEditEquipmentName.Size = new Size(920, 25);
+            txtEditEquipmentName.Size = new Size(920, 29);
             txtEditEquipmentName.TabIndex = 2;
             // 
             // lblEquipmentName
@@ -710,7 +1453,7 @@
             cmbAddEquipmentCategory.FormattingEnabled = true;
             cmbAddEquipmentCategory.Location = new Point(30, 300);
             cmbAddEquipmentCategory.Name = "cmbAddEquipmentCategory";
-            cmbAddEquipmentCategory.Size = new Size(520, 25);
+            cmbAddEquipmentCategory.Size = new Size(520, 29);
             cmbAddEquipmentCategory.TabIndex = 8;
             // 
             // label6
@@ -729,7 +1472,7 @@
             numAddEquipmentQuantity.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
             numAddEquipmentQuantity.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
             numAddEquipmentQuantity.Name = "numAddEquipmentQuantity";
-            numAddEquipmentQuantity.Size = new Size(329, 25);
+            numAddEquipmentQuantity.Size = new Size(329, 29);
             numAddEquipmentQuantity.TabIndex = 6;
             numAddEquipmentQuantity.Value = new decimal(new int[] { 1, 0, 0, 0 });
             // 
@@ -751,7 +1494,7 @@
             cmbAddEquipmentStatus.FormattingEnabled = true;
             cmbAddEquipmentStatus.Location = new Point(30, 200);
             cmbAddEquipmentStatus.Name = "cmbAddEquipmentStatus";
-            cmbAddEquipmentStatus.Size = new Size(520, 25);
+            cmbAddEquipmentStatus.Size = new Size(520, 29);
             cmbAddEquipmentStatus.TabIndex = 4;
             // 
             // label2
@@ -770,7 +1513,7 @@
             txtAddEquipmentName.ForeColor = Color.FromArgb(51, 51, 51);
             txtAddEquipmentName.Location = new Point(30, 105);
             txtAddEquipmentName.Name = "txtAddEquipmentName";
-            txtAddEquipmentName.Size = new Size(909, 25);
+            txtAddEquipmentName.Size = new Size(909, 29);
             txtAddEquipmentName.TabIndex = 2;
             // 
             // label4
@@ -813,24 +1556,24 @@
             dgvEquipment.BackgroundColor = Color.White;
             dgvEquipment.BorderStyle = BorderStyle.None;
             dgvEquipment.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
-            dataGridViewCellStyle89.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle89.BackColor = Color.FromArgb(235, 241, 248);
-            dataGridViewCellStyle89.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            dataGridViewCellStyle89.ForeColor = Color.FromArgb(35, 55, 80);
-            dataGridViewCellStyle89.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle89.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle89.WrapMode = DataGridViewTriState.True;
-            dgvEquipment.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle89;
+            dataGridViewCellStyle8.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle8.BackColor = Color.FromArgb(235, 241, 248);
+            dataGridViewCellStyle8.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle8.ForeColor = Color.FromArgb(35, 55, 80);
+            dataGridViewCellStyle8.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle8.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle8.WrapMode = DataGridViewTriState.True;
+            dgvEquipment.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle8;
             dgvEquipment.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvEquipment.Columns.AddRange(new DataGridViewColumn[] { colEquipmentID, colEquipmentName, colCategory, colQuantity, colAvailable, colCondition, colEquipmentStatus });
-            dataGridViewCellStyle90.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle90.BackColor = Color.White;
-            dataGridViewCellStyle90.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            dataGridViewCellStyle90.ForeColor = Color.FromArgb(45, 55, 70);
-            dataGridViewCellStyle90.SelectionBackColor = Color.FromArgb(225, 238, 250);
-            dataGridViewCellStyle90.SelectionForeColor = Color.FromArgb(30, 50, 75);
-            dataGridViewCellStyle90.WrapMode = DataGridViewTriState.False;
-            dgvEquipment.DefaultCellStyle = dataGridViewCellStyle90;
+            dataGridViewCellStyle9.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle9.BackColor = Color.White;
+            dataGridViewCellStyle9.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle9.ForeColor = Color.FromArgb(45, 55, 70);
+            dataGridViewCellStyle9.SelectionBackColor = Color.FromArgb(225, 238, 250);
+            dataGridViewCellStyle9.SelectionForeColor = Color.FromArgb(30, 50, 75);
+            dataGridViewCellStyle9.WrapMode = DataGridViewTriState.False;
+            dgvEquipment.DefaultCellStyle = dataGridViewCellStyle9;
             dgvEquipment.EnableHeadersVisualStyles = false;
             dgvEquipment.GridColor = Color.FromArgb(230, 235, 240);
             dgvEquipment.Location = new Point(20, 60);
@@ -838,6 +1581,7 @@
             dgvEquipment.Name = "dgvEquipment";
             dgvEquipment.ReadOnly = true;
             dgvEquipment.RowHeadersVisible = false;
+            dgvEquipment.RowHeadersWidth = 51;
             dgvEquipment.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
             dgvEquipment.Size = new Size(960, 435);
             dgvEquipment.TabIndex = 1;
@@ -846,6 +1590,7 @@
             // 
             colEquipmentID.DataPropertyName = "EquipmentID";
             colEquipmentID.HeaderText = "Equipment ID";
+            colEquipmentID.MinimumWidth = 6;
             colEquipmentID.Name = "colEquipmentID";
             colEquipmentID.ReadOnly = true;
             // 
@@ -853,6 +1598,7 @@
             // 
             colEquipmentName.DataPropertyName = "EquipmentName";
             colEquipmentName.HeaderText = "Equipment Name";
+            colEquipmentName.MinimumWidth = 6;
             colEquipmentName.Name = "colEquipmentName";
             colEquipmentName.ReadOnly = true;
             // 
@@ -860,6 +1606,7 @@
             // 
             colCategory.DataPropertyName = "Category";
             colCategory.HeaderText = "Category";
+            colCategory.MinimumWidth = 6;
             colCategory.Name = "colCategory";
             colCategory.ReadOnly = true;
             // 
@@ -867,6 +1614,7 @@
             // 
             colQuantity.DataPropertyName = "Quantity";
             colQuantity.HeaderText = "Quantity";
+            colQuantity.MinimumWidth = 6;
             colQuantity.Name = "colQuantity";
             colQuantity.ReadOnly = true;
             // 
@@ -874,6 +1622,7 @@
             // 
             colAvailable.DataPropertyName = "Available";
             colAvailable.HeaderText = "Available";
+            colAvailable.MinimumWidth = 6;
             colAvailable.Name = "colAvailable";
             colAvailable.ReadOnly = true;
             // 
@@ -881,6 +1630,7 @@
             // 
             colCondition.DataPropertyName = "Condition";
             colCondition.HeaderText = "Condition";
+            colCondition.MinimumWidth = 6;
             colCondition.Name = "colCondition";
             colCondition.ReadOnly = true;
             // 
@@ -888,6 +1638,7 @@
             // 
             colEquipmentStatus.DataPropertyName = "Status";
             colEquipmentStatus.HeaderText = "Status";
+            colEquipmentStatus.MinimumWidth = 6;
             colEquipmentStatus.Name = "colEquipmentStatus";
             colEquipmentStatus.ReadOnly = true;
             // 
@@ -989,7 +1740,7 @@
             txtSearchEquipment.ForeColor = Color.FromArgb(55, 65, 80);
             txtSearchEquipment.Location = new Point(25, 115);
             txtSearchEquipment.Name = "txtSearchEquipment";
-            txtSearchEquipment.Size = new Size(350, 25);
+            txtSearchEquipment.Size = new Size(350, 29);
             txtSearchEquipment.TabIndex = 2;
             // 
             // pnlDashboardPage
@@ -1027,30 +1778,31 @@
             dgvRecentRecords.BackgroundColor = Color.White;
             dgvRecentRecords.BorderStyle = BorderStyle.None;
             dgvRecentRecords.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
-            dataGridViewCellStyle91.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle91.BackColor = Color.FromArgb(235, 241, 248);
-            dataGridViewCellStyle91.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            dataGridViewCellStyle91.ForeColor = Color.FromArgb(35, 55, 80);
-            dataGridViewCellStyle91.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle91.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle91.WrapMode = DataGridViewTriState.False;
-            dgvRecentRecords.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle91;
+            dataGridViewCellStyle10.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle10.BackColor = Color.FromArgb(235, 241, 248);
+            dataGridViewCellStyle10.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle10.ForeColor = Color.FromArgb(35, 55, 80);
+            dataGridViewCellStyle10.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle10.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle10.WrapMode = DataGridViewTriState.False;
+            dgvRecentRecords.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle10;
             dgvRecentRecords.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvRecentRecords.Columns.AddRange(new DataGridViewColumn[] { colBorrowID, colBorrower, colEquipment, colDateBorrowed, colDueDate, colStatus });
-            dataGridViewCellStyle92.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle92.BackColor = Color.White;
-            dataGridViewCellStyle92.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            dataGridViewCellStyle92.ForeColor = Color.FromArgb(45, 55, 70);
-            dataGridViewCellStyle92.SelectionBackColor = Color.FromArgb(225, 238, 250);
-            dataGridViewCellStyle92.SelectionForeColor = Color.FromArgb(30, 50, 75);
-            dataGridViewCellStyle92.WrapMode = DataGridViewTriState.False;
-            dgvRecentRecords.DefaultCellStyle = dataGridViewCellStyle92;
+            dataGridViewCellStyle11.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle11.BackColor = Color.White;
+            dataGridViewCellStyle11.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle11.ForeColor = Color.FromArgb(45, 55, 70);
+            dataGridViewCellStyle11.SelectionBackColor = Color.FromArgb(225, 238, 250);
+            dataGridViewCellStyle11.SelectionForeColor = Color.FromArgb(30, 50, 75);
+            dataGridViewCellStyle11.WrapMode = DataGridViewTriState.False;
+            dgvRecentRecords.DefaultCellStyle = dataGridViewCellStyle11;
             dgvRecentRecords.GridColor = Color.FromArgb(230, 235, 240);
             dgvRecentRecords.Location = new Point(20, 60);
             dgvRecentRecords.MultiSelect = false;
             dgvRecentRecords.Name = "dgvRecentRecords";
             dgvRecentRecords.ReadOnly = true;
             dgvRecentRecords.RowHeadersVisible = false;
+            dgvRecentRecords.RowHeadersWidth = 51;
             dgvRecentRecords.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
             dgvRecentRecords.Size = new Size(960, 300);
             dgvRecentRecords.TabIndex = 1;
@@ -1060,6 +1812,7 @@
             colBorrowID.DataPropertyName = "BorrowID";
             colBorrowID.FillWeight = 2.087144F;
             colBorrowID.HeaderText = "Borrow ID";
+            colBorrowID.MinimumWidth = 6;
             colBorrowID.Name = "colBorrowID";
             colBorrowID.ReadOnly = true;
             // 
@@ -1068,6 +1821,7 @@
             colBorrower.DataPropertyName = "Borrower";
             colBorrower.FillWeight = 13.14128F;
             colBorrower.HeaderText = "Borrower";
+            colBorrower.MinimumWidth = 6;
             colBorrower.Name = "colBorrower";
             colBorrower.ReadOnly = true;
             // 
@@ -1077,6 +1831,7 @@
             colEquipment.DataPropertyName = "Equipment";
             colEquipment.FillWeight = 284.771576F;
             colEquipment.HeaderText = "Equipment";
+            colEquipment.MinimumWidth = 6;
             colEquipment.Name = "colEquipment";
             colEquipment.ReadOnly = true;
             colEquipment.Width = 200;
@@ -1086,6 +1841,7 @@
             colDateBorrowed.AutoSizeMode = DataGridViewAutoSizeColumnMode.None;
             colDateBorrowed.DataPropertyName = "DateBorrowed";
             colDateBorrowed.HeaderText = "Date Borrowed";
+            colDateBorrowed.MinimumWidth = 6;
             colDateBorrowed.Name = "colDateBorrowed";
             colDateBorrowed.ReadOnly = true;
             colDateBorrowed.Width = 140;
@@ -1095,6 +1851,7 @@
             colDueDate.AutoSizeMode = DataGridViewAutoSizeColumnMode.None;
             colDueDate.DataPropertyName = "DueDate";
             colDueDate.HeaderText = "Due Date";
+            colDueDate.MinimumWidth = 6;
             colDueDate.Name = "colDueDate";
             colDueDate.ReadOnly = true;
             colDueDate.Width = 140;
@@ -1104,6 +1861,7 @@
             colStatus.AutoSizeMode = DataGridViewAutoSizeColumnMode.None;
             colStatus.DataPropertyName = "Status";
             colStatus.HeaderText = "Status";
+            colStatus.MinimumWidth = 6;
             colStatus.Name = "colStatus";
             colStatus.ReadOnly = true;
             colStatus.Width = 120;
@@ -1354,723 +2112,9 @@
             lblAdminProfileTitle.TabIndex = 0;
             lblAdminProfileTitle.Text = "Admin Profile";
             // 
-            // pnlHistoryPage
-            // 
-            pnlHistoryPage.Controls.Add(pnlHistoryTable);
-            pnlHistoryPage.Controls.Add(btnClearHistory);
-            pnlHistoryPage.Controls.Add(btnViewHistoryDetails);
-            pnlHistoryPage.Controls.Add(btnSearchHistory);
-            pnlHistoryPage.Controls.Add(dtpHistoryDate);
-            pnlHistoryPage.Controls.Add(cmbHistoryType);
-            pnlHistoryPage.Controls.Add(txtSearchHistory);
-            pnlHistoryPage.Controls.Add(lblHistorySubtitle);
-            pnlHistoryPage.Controls.Add(lblHistoryTitle);
-            pnlHistoryPage.Dock = DockStyle.Fill;
-            pnlHistoryPage.Location = new Point(0, 0);
-            pnlHistoryPage.Name = "pnlHistoryPage";
-            pnlHistoryPage.Size = new Size(1034, 787);
-            pnlHistoryPage.TabIndex = 10;
-            pnlHistoryPage.Visible = false;
-            // 
-            // pnlHistoryTable
-            // 
-            pnlHistoryTable.BackColor = Color.White;
-            pnlHistoryTable.BorderStyle = BorderStyle.FixedSingle;
-            pnlHistoryTable.Controls.Add(dgvHistory);
-            pnlHistoryTable.Controls.Add(lblHistoryTableTitle);
-            pnlHistoryTable.Location = new Point(30, 235);
-            pnlHistoryTable.Name = "pnlHistoryTable";
-            pnlHistoryTable.Size = new Size(980, 520);
-            pnlHistoryTable.TabIndex = 8;
-            // 
-            // dgvHistory
-            // 
-            dgvHistory.AllowUserToAddRows = false;
-            dgvHistory.AllowUserToDeleteRows = false;
-            dgvHistory.AllowUserToResizeColumns = false;
-            dgvHistory.AllowUserToResizeRows = false;
-            dataGridViewCellStyle93.BackColor = Color.FromArgb(245, 247, 250);
-            dgvHistory.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle93;
-            dgvHistory.BackgroundColor = Color.White;
-            dgvHistory.BorderStyle = BorderStyle.None;
-            dgvHistory.ClipboardCopyMode = DataGridViewClipboardCopyMode.EnableAlwaysIncludeHeaderText;
-            dataGridViewCellStyle94.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle94.BackColor = Color.FromArgb(21, 43, 68);
-            dataGridViewCellStyle94.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            dataGridViewCellStyle94.ForeColor = Color.White;
-            dataGridViewCellStyle94.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle94.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle94.WrapMode = DataGridViewTriState.True;
-            dgvHistory.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle94;
-            dgvHistory.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvHistory.Columns.AddRange(new DataGridViewColumn[] { colHistoryID, colHistoryBorrowerNumber, colHistoryBorrowerName, colHistoryEquipment, colHistoryType, colHistoryDate, colHistoryDueDate, colHistoryStatus });
-            dgvHistory.Location = new Point(20, 65);
-            dgvHistory.MultiSelect = false;
-            dgvHistory.Name = "dgvHistory";
-            dgvHistory.ReadOnly = true;
-            dgvHistory.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgvHistory.Size = new Size(930, 430);
-            dgvHistory.TabIndex = 1;
-            // 
-            // colHistoryID
-            // 
-            colHistoryID.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
-            colHistoryID.HeaderText = "Transaction ID";
-            colHistoryID.Name = "colHistoryID";
-            colHistoryID.ReadOnly = true;
-            colHistoryID.SortMode = DataGridViewColumnSortMode.NotSortable;
-            // 
-            // colHistoryBorrowerNumber
-            // 
-            colHistoryBorrowerNumber.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
-            colHistoryBorrowerNumber.HeaderText = "Borrower Number";
-            colHistoryBorrowerNumber.Name = "colHistoryBorrowerNumber";
-            colHistoryBorrowerNumber.ReadOnly = true;
-            colHistoryBorrowerNumber.SortMode = DataGridViewColumnSortMode.NotSortable;
-            // 
-            // colHistoryBorrowerName
-            // 
-            colHistoryBorrowerName.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
-            colHistoryBorrowerName.HeaderText = "Borrower Name";
-            colHistoryBorrowerName.Name = "colHistoryBorrowerName";
-            colHistoryBorrowerName.ReadOnly = true;
-            colHistoryBorrowerName.SortMode = DataGridViewColumnSortMode.NotSortable;
-            // 
-            // colHistoryEquipment
-            // 
-            colHistoryEquipment.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
-            colHistoryEquipment.HeaderText = "Equipment";
-            colHistoryEquipment.Name = "colHistoryEquipment";
-            colHistoryEquipment.ReadOnly = true;
-            colHistoryEquipment.SortMode = DataGridViewColumnSortMode.NotSortable;
-            // 
-            // colHistoryType
-            // 
-            colHistoryType.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
-            colHistoryType.HeaderText = "Transaction Type";
-            colHistoryType.Name = "colHistoryType";
-            colHistoryType.ReadOnly = true;
-            colHistoryType.SortMode = DataGridViewColumnSortMode.NotSortable;
-            // 
-            // colHistoryDate
-            // 
-            colHistoryDate.HeaderText = "Transaction Date";
-            colHistoryDate.Name = "colHistoryDate";
-            colHistoryDate.ReadOnly = true;
-            colHistoryDate.SortMode = DataGridViewColumnSortMode.NotSortable;
-            // 
-            // colHistoryDueDate
-            // 
-            colHistoryDueDate.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
-            colHistoryDueDate.HeaderText = "Due Date";
-            colHistoryDueDate.Name = "colHistoryDueDate";
-            colHistoryDueDate.ReadOnly = true;
-            colHistoryDueDate.SortMode = DataGridViewColumnSortMode.NotSortable;
-            // 
-            // colHistoryStatus
-            // 
-            colHistoryStatus.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
-            colHistoryStatus.HeaderText = "Status";
-            colHistoryStatus.Name = "colHistoryStatus";
-            colHistoryStatus.ReadOnly = true;
-            colHistoryStatus.SortMode = DataGridViewColumnSortMode.NotSortable;
-            // 
-            // lblHistoryTableTitle
-            // 
-            lblHistoryTableTitle.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblHistoryTableTitle.ForeColor = Color.DarkSlateGray;
-            lblHistoryTableTitle.Location = new Point(25, 20);
-            lblHistoryTableTitle.Name = "lblHistoryTableTitle";
-            lblHistoryTableTitle.Size = new Size(450, 30);
-            lblHistoryTableTitle.TabIndex = 0;
-            lblHistoryTableTitle.Text = "Transaction History";
-            // 
-            // btnClearHistory
-            // 
-            btnClearHistory.BackColor = Color.FromArgb(100, 110, 120);
-            btnClearHistory.Cursor = Cursors.Hand;
-            btnClearHistory.FlatAppearance.BorderSize = 0;
-            btnClearHistory.FlatStyle = FlatStyle.Flat;
-            btnClearHistory.Font = new Font("Segoe UI", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnClearHistory.ForeColor = Color.White;
-            btnClearHistory.Location = new Point(175, 175);
-            btnClearHistory.Name = "btnClearHistory";
-            btnClearHistory.Size = new Size(130, 40);
-            btnClearHistory.TabIndex = 7;
-            btnClearHistory.Text = "Clear Filters";
-            btnClearHistory.UseVisualStyleBackColor = false;
-            // 
-            // btnViewHistoryDetails
-            // 
-            btnViewHistoryDetails.BackColor = Color.FromArgb(40, 107, 170);
-            btnViewHistoryDetails.Cursor = Cursors.Hand;
-            btnViewHistoryDetails.FlatAppearance.BorderSize = 0;
-            btnViewHistoryDetails.FlatStyle = FlatStyle.Flat;
-            btnViewHistoryDetails.Font = new Font("Segoe UI", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnViewHistoryDetails.ForeColor = Color.White;
-            btnViewHistoryDetails.Location = new Point(30, 175);
-            btnViewHistoryDetails.Name = "btnViewHistoryDetails";
-            btnViewHistoryDetails.Size = new Size(130, 40);
-            btnViewHistoryDetails.TabIndex = 6;
-            btnViewHistoryDetails.Text = "View Details";
-            btnViewHistoryDetails.UseVisualStyleBackColor = false;
-            // 
-            // btnSearchHistory
-            // 
-            btnSearchHistory.BackColor = Color.FromArgb(40, 107, 170);
-            btnSearchHistory.Cursor = Cursors.Hand;
-            btnSearchHistory.FlatAppearance.BorderSize = 0;
-            btnSearchHistory.FlatStyle = FlatStyle.Flat;
-            btnSearchHistory.Font = new Font("Segoe UI", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnSearchHistory.ForeColor = Color.White;
-            btnSearchHistory.Location = new Point(745, 115);
-            btnSearchHistory.Name = "btnSearchHistory";
-            btnSearchHistory.Size = new Size(100, 38);
-            btnSearchHistory.TabIndex = 5;
-            btnSearchHistory.Text = "Search";
-            btnSearchHistory.UseVisualStyleBackColor = false;
-            // 
-            // dtpHistoryDate
-            // 
-            dtpHistoryDate.Format = DateTimePickerFormat.Short;
-            dtpHistoryDate.Location = new Point(550, 115);
-            dtpHistoryDate.Name = "dtpHistoryDate";
-            dtpHistoryDate.Size = new Size(180, 25);
-            dtpHistoryDate.TabIndex = 4;
-            // 
-            // cmbHistoryType
-            // 
-            cmbHistoryType.BackColor = Color.White;
-            cmbHistoryType.DropDownStyle = ComboBoxStyle.DropDownList;
-            cmbHistoryType.FormattingEnabled = true;
-            cmbHistoryType.Items.AddRange(new object[] { "All Transactions", "", "", "", "Borrow", "", "", "", "Return" });
-            cmbHistoryType.Location = new Point(345, 115);
-            cmbHistoryType.Name = "cmbHistoryType";
-            cmbHistoryType.Size = new Size(190, 25);
-            cmbHistoryType.TabIndex = 3;
-            // 
-            // txtSearchHistory
-            // 
-            txtSearchHistory.BackColor = Color.White;
-            txtSearchHistory.ForeColor = Color.LightGray;
-            txtSearchHistory.Location = new Point(30, 115);
-            txtSearchHistory.Name = "txtSearchHistory";
-            txtSearchHistory.Size = new Size(300, 25);
-            txtSearchHistory.TabIndex = 2;
-            txtSearchHistory.Text = "Borrower ID";
-            // 
-            // lblHistorySubtitle
-            // 
-            lblHistorySubtitle.BackColor = Color.Transparent;
-            lblHistorySubtitle.ForeColor = Color.DimGray;
-            lblHistorySubtitle.Location = new Point(33, 75);
-            lblHistorySubtitle.Name = "lblHistorySubtitle";
-            lblHistorySubtitle.Size = new Size(800, 25);
-            lblHistorySubtitle.TabIndex = 1;
-            lblHistorySubtitle.Text = "Search and review previous borrowing and return transactions.";
-            // 
-            // lblHistoryTitle
-            // 
-            lblHistoryTitle.BackColor = Color.Transparent;
-            lblHistoryTitle.Font = new Font("Segoe UI", 21.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblHistoryTitle.ForeColor = Color.DarkSlateGray;
-            lblHistoryTitle.Location = new Point(30, 25);
-            lblHistoryTitle.Name = "lblHistoryTitle";
-            lblHistoryTitle.Size = new Size(500, 45);
-            lblHistoryTitle.TabIndex = 0;
-            lblHistoryTitle.Text = "Search && History";
-            // 
-            // pnlReturnsPage
-            // 
-            pnlReturnsPage.Controls.Add(pnlReturnsTable);
-            pnlReturnsPage.Controls.Add(btnViewReturnDetails);
-            pnlReturnsPage.Controls.Add(btnProcessReturn);
-            pnlReturnsPage.Controls.Add(btnSearchReturns);
-            pnlReturnsPage.Controls.Add(cmbReturnStatus);
-            pnlReturnsPage.Controls.Add(txtSearchReturns);
-            pnlReturnsPage.Controls.Add(lblReturnsSubtitle);
-            pnlReturnsPage.Controls.Add(lblReturnsTitle);
-            pnlReturnsPage.Dock = DockStyle.Fill;
-            pnlReturnsPage.Location = new Point(0, 0);
-            pnlReturnsPage.Name = "pnlReturnsPage";
-            pnlReturnsPage.Size = new Size(1034, 787);
-            pnlReturnsPage.TabIndex = 9;
-            pnlReturnsPage.Visible = false;
-            // 
-            // pnlReturnsTable
-            // 
-            pnlReturnsTable.BackColor = Color.White;
-            pnlReturnsTable.BorderStyle = BorderStyle.FixedSingle;
-            pnlReturnsTable.Controls.Add(dgvReturns);
-            pnlReturnsTable.Controls.Add(lblReturnsTableTitle);
-            pnlReturnsTable.Location = new Point(30, 235);
-            pnlReturnsTable.Name = "pnlReturnsTable";
-            pnlReturnsTable.Size = new Size(1000, 530);
-            pnlReturnsTable.TabIndex = 7;
-            // 
-            // dgvReturns
-            // 
-            dgvReturns.AllowUserToAddRows = false;
-            dgvReturns.AllowUserToDeleteRows = false;
-            dgvReturns.AllowUserToResizeRows = false;
-            dgvReturns.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
-            dgvReturns.BackgroundColor = Color.FromArgb(245, 247, 250);
-            dgvReturns.BorderStyle = BorderStyle.None;
-            dataGridViewCellStyle95.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle95.BackColor = Color.FromArgb(21, 43, 68);
-            dataGridViewCellStyle95.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            dataGridViewCellStyle95.ForeColor = Color.White;
-            dataGridViewCellStyle95.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle95.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle95.WrapMode = DataGridViewTriState.True;
-            dgvReturns.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle95;
-            dgvReturns.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvReturns.Columns.AddRange(new DataGridViewColumn[] { colReturnBorrowingID, colReturnBorrowerNumber, colReturnBorrowerName, colReturnEquipment, colReturnBorrowDate, colReturnDueDate, colReturnDate, colReturnStatus, colReturnCondition });
-            dataGridViewCellStyle96.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle96.BackColor = Color.White;
-            dataGridViewCellStyle96.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            dataGridViewCellStyle96.ForeColor = Color.FromArgb(45, 55, 70);
-            dataGridViewCellStyle96.SelectionBackColor = Color.FromArgb(220, 235, 250);
-            dataGridViewCellStyle96.SelectionForeColor = Color.FromArgb(21, 43, 68);
-            dataGridViewCellStyle96.WrapMode = DataGridViewTriState.False;
-            dgvReturns.DefaultCellStyle = dataGridViewCellStyle96;
-            dgvReturns.EnableHeadersVisualStyles = false;
-            dgvReturns.Location = new Point(20, 65);
-            dgvReturns.Name = "dgvReturns";
-            dgvReturns.ReadOnly = true;
-            dgvReturns.RowHeadersVisible = false;
-            dgvReturns.RowTemplate.Height = 40;
-            dgvReturns.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgvReturns.Size = new Size(959, 445);
-            dgvReturns.TabIndex = 1;
-            // 
-            // colReturnBorrowingID
-            // 
-            colReturnBorrowingID.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
-            colReturnBorrowingID.HeaderText = "Borrowing ID";
-            colReturnBorrowingID.Name = "colReturnBorrowingID";
-            colReturnBorrowingID.ReadOnly = true;
-            colReturnBorrowingID.SortMode = DataGridViewColumnSortMode.NotSortable;
-            // 
-            // colReturnBorrowerNumber
-            // 
-            colReturnBorrowerNumber.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
-            colReturnBorrowerNumber.HeaderText = "Borrower Number";
-            colReturnBorrowerNumber.Name = "colReturnBorrowerNumber";
-            colReturnBorrowerNumber.ReadOnly = true;
-            colReturnBorrowerNumber.SortMode = DataGridViewColumnSortMode.NotSortable;
-            // 
-            // colReturnBorrowerName
-            // 
-            colReturnBorrowerName.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
-            colReturnBorrowerName.HeaderText = "Borrower Name";
-            colReturnBorrowerName.Name = "colReturnBorrowerName";
-            colReturnBorrowerName.ReadOnly = true;
-            colReturnBorrowerName.SortMode = DataGridViewColumnSortMode.NotSortable;
-            // 
-            // colReturnEquipment
-            // 
-            colReturnEquipment.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
-            colReturnEquipment.HeaderText = "Equipment";
-            colReturnEquipment.Name = "colReturnEquipment";
-            colReturnEquipment.ReadOnly = true;
-            colReturnEquipment.SortMode = DataGridViewColumnSortMode.NotSortable;
-            // 
-            // colReturnBorrowDate
-            // 
-            colReturnBorrowDate.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
-            colReturnBorrowDate.HeaderText = "Borrow Date";
-            colReturnBorrowDate.Name = "colReturnBorrowDate";
-            colReturnBorrowDate.ReadOnly = true;
-            colReturnBorrowDate.SortMode = DataGridViewColumnSortMode.NotSortable;
-            // 
-            // colReturnDueDate
-            // 
-            colReturnDueDate.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
-            colReturnDueDate.HeaderText = "Due Date";
-            colReturnDueDate.Name = "colReturnDueDate";
-            colReturnDueDate.ReadOnly = true;
-            colReturnDueDate.SortMode = DataGridViewColumnSortMode.NotSortable;
-            // 
-            // colReturnDate
-            // 
-            colReturnDate.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
-            colReturnDate.HeaderText = "Return Date";
-            colReturnDate.Name = "colReturnDate";
-            colReturnDate.ReadOnly = true;
-            colReturnDate.SortMode = DataGridViewColumnSortMode.NotSortable;
-            // 
-            // colReturnStatus
-            // 
-            colReturnStatus.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
-            colReturnStatus.HeaderText = "Return Status";
-            colReturnStatus.Name = "colReturnStatus";
-            colReturnStatus.ReadOnly = true;
-            colReturnStatus.SortMode = DataGridViewColumnSortMode.NotSortable;
-            // 
-            // colReturnCondition
-            // 
-            colReturnCondition.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
-            colReturnCondition.HeaderText = "Equipment Condition";
-            colReturnCondition.Name = "colReturnCondition";
-            colReturnCondition.ReadOnly = true;
-            colReturnCondition.SortMode = DataGridViewColumnSortMode.NotSortable;
-            // 
-            // lblReturnsTableTitle
-            // 
-            lblReturnsTableTitle.BackColor = Color.Transparent;
-            lblReturnsTableTitle.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblReturnsTableTitle.ForeColor = Color.DarkSlateGray;
-            lblReturnsTableTitle.Location = new Point(25, 20);
-            lblReturnsTableTitle.Name = "lblReturnsTableTitle";
-            lblReturnsTableTitle.Size = new Size(450, 30);
-            lblReturnsTableTitle.TabIndex = 0;
-            lblReturnsTableTitle.Text = "Borrowing and Return Records";
-            // 
-            // btnViewReturnDetails
-            // 
-            btnViewReturnDetails.BackColor = Color.FromArgb(40, 107, 170);
-            btnViewReturnDetails.Cursor = Cursors.Hand;
-            btnViewReturnDetails.FlatAppearance.BorderSize = 0;
-            btnViewReturnDetails.FlatStyle = FlatStyle.Flat;
-            btnViewReturnDetails.Font = new Font("Segoe UI", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnViewReturnDetails.ForeColor = Color.White;
-            btnViewReturnDetails.Location = new Point(205, 175);
-            btnViewReturnDetails.Name = "btnViewReturnDetails";
-            btnViewReturnDetails.Size = new Size(130, 40);
-            btnViewReturnDetails.TabIndex = 6;
-            btnViewReturnDetails.Text = "View Details";
-            btnViewReturnDetails.UseVisualStyleBackColor = false;
-            // 
-            // btnProcessReturn
-            // 
-            btnProcessReturn.BackColor = Color.FromArgb(40, 145, 100);
-            btnProcessReturn.Cursor = Cursors.Hand;
-            btnProcessReturn.FlatAppearance.BorderSize = 0;
-            btnProcessReturn.FlatStyle = FlatStyle.Flat;
-            btnProcessReturn.Font = new Font("Segoe UI", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnProcessReturn.ForeColor = Color.White;
-            btnProcessReturn.Location = new Point(30, 175);
-            btnProcessReturn.Name = "btnProcessReturn";
-            btnProcessReturn.Size = new Size(160, 40);
-            btnProcessReturn.TabIndex = 5;
-            btnProcessReturn.Text = "Process Return";
-            btnProcessReturn.UseVisualStyleBackColor = false;
-            // 
-            // btnSearchReturns
-            // 
-            btnSearchReturns.BackColor = Color.FromArgb(40, 107, 170);
-            btnSearchReturns.Cursor = Cursors.Hand;
-            btnSearchReturns.FlatAppearance.BorderSize = 0;
-            btnSearchReturns.FlatStyle = FlatStyle.Flat;
-            btnSearchReturns.Font = new Font("Segoe UI", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnSearchReturns.ForeColor = Color.White;
-            btnSearchReturns.Location = new Point(550, 115);
-            btnSearchReturns.Name = "btnSearchReturns";
-            btnSearchReturns.Size = new Size(100, 38);
-            btnSearchReturns.TabIndex = 4;
-            btnSearchReturns.Text = "Search";
-            btnSearchReturns.UseVisualStyleBackColor = false;
-            // 
-            // cmbReturnStatus
-            // 
-            cmbReturnStatus.BackColor = Color.White;
-            cmbReturnStatus.DropDownStyle = ComboBoxStyle.DropDownList;
-            cmbReturnStatus.ForeColor = Color.FromArgb(51, 51, 51);
-            cmbReturnStatus.FormattingEnabled = true;
-            cmbReturnStatus.Items.AddRange(new object[] { "Returned", "", "", "", "Returned with Damage", "", "", "", "Incomplete Return" });
-            cmbReturnStatus.Location = new Point(345, 115);
-            cmbReturnStatus.Name = "cmbReturnStatus";
-            cmbReturnStatus.Size = new Size(190, 25);
-            cmbReturnStatus.TabIndex = 3;
-            // 
-            // txtSearchReturns
-            // 
-            txtSearchReturns.BackColor = Color.White;
-            txtSearchReturns.ForeColor = Color.LightGray;
-            txtSearchReturns.Location = new Point(30, 115);
-            txtSearchReturns.Name = "txtSearchReturns";
-            txtSearchReturns.Size = new Size(300, 25);
-            txtSearchReturns.TabIndex = 2;
-            txtSearchReturns.Text = "Borrower ID";
-            // 
-            // lblReturnsSubtitle
-            // 
-            lblReturnsSubtitle.BackColor = Color.Transparent;
-            lblReturnsSubtitle.ForeColor = Color.DimGray;
-            lblReturnsSubtitle.Location = new Point(33, 75);
-            lblReturnsSubtitle.Name = "lblReturnsSubtitle";
-            lblReturnsSubtitle.Size = new Size(750, 25);
-            lblReturnsSubtitle.TabIndex = 1;
-            lblReturnsSubtitle.Text = "Review borrowed equipment and process returned items.";
-            // 
-            // lblReturnsTitle
-            // 
-            lblReturnsTitle.BackColor = Color.Transparent;
-            lblReturnsTitle.Font = new Font("Segoe UI", 20.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblReturnsTitle.ForeColor = Color.DarkSlateGray;
-            lblReturnsTitle.Location = new Point(30, 25);
-            lblReturnsTitle.Name = "lblReturnsTitle";
-            lblReturnsTitle.Size = new Size(500, 45);
-            lblReturnsTitle.TabIndex = 0;
-            lblReturnsTitle.Text = "Returns Management";
-            // 
-            // pnlBorrowersPage
-            // 
-            pnlBorrowersPage.Controls.Add(pnlBorrowersTable);
-            pnlBorrowersPage.Controls.Add(btnDeleteBorrower);
-            pnlBorrowersPage.Controls.Add(btnEditBorrower);
-            pnlBorrowersPage.Controls.Add(btnAddBorrower);
-            pnlBorrowersPage.Controls.Add(btnSearchBorrowers);
-            pnlBorrowersPage.Controls.Add(cmbBorrowerStatus);
-            pnlBorrowersPage.Controls.Add(cmbBorrowerType);
-            pnlBorrowersPage.Controls.Add(txtSearchBorrowers);
-            pnlBorrowersPage.Controls.Add(lblBorrowersSubtitle);
-            pnlBorrowersPage.Controls.Add(lblBorrowersTitle);
-            pnlBorrowersPage.Dock = DockStyle.Fill;
-            pnlBorrowersPage.Location = new Point(0, 0);
-            pnlBorrowersPage.Name = "pnlBorrowersPage";
-            pnlBorrowersPage.Size = new Size(1034, 787);
-            pnlBorrowersPage.TabIndex = 8;
-            pnlBorrowersPage.Visible = false;
-            // 
-            // pnlBorrowersTable
-            // 
-            pnlBorrowersTable.BackColor = Color.White;
-            pnlBorrowersTable.BorderStyle = BorderStyle.FixedSingle;
-            pnlBorrowersTable.Controls.Add(dgvBorrowers);
-            pnlBorrowersTable.Controls.Add(lblBorrowersTableTitle);
-            pnlBorrowersTable.Location = new Point(30, 235);
-            pnlBorrowersTable.Name = "pnlBorrowersTable";
-            pnlBorrowersTable.Size = new Size(991, 519);
-            pnlBorrowersTable.TabIndex = 11;
-            // 
-            // dgvBorrowers
-            // 
-            dgvBorrowers.AllowUserToAddRows = false;
-            dgvBorrowers.AllowUserToDeleteRows = false;
-            dgvBorrowers.AllowUserToResizeColumns = false;
-            dataGridViewCellStyle97.BackColor = Color.FromArgb(245, 247, 250);
-            dgvBorrowers.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle97;
-            dgvBorrowers.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
-            dgvBorrowers.BackgroundColor = Color.White;
-            dgvBorrowers.BorderStyle = BorderStyle.None;
-            dataGridViewCellStyle98.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle98.BackColor = Color.FromArgb(21, 43, 68);
-            dataGridViewCellStyle98.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            dataGridViewCellStyle98.ForeColor = Color.White;
-            dataGridViewCellStyle98.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle98.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle98.WrapMode = DataGridViewTriState.True;
-            dgvBorrowers.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle98;
-            dgvBorrowers.ColumnHeadersHeight = 45;
-            dgvBorrowers.Columns.AddRange(new DataGridViewColumn[] { colBorrowerID, colDepartmentCourse, colContactNumber, colBorrowerStatus, colBorrowerType, colBorrowerNumber, colBorrowerName });
-            dataGridViewCellStyle99.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle99.BackColor = Color.White;
-            dataGridViewCellStyle99.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            dataGridViewCellStyle99.ForeColor = Color.FromArgb(45, 55, 70);
-            dataGridViewCellStyle99.SelectionBackColor = Color.FromArgb(220, 235, 250);
-            dataGridViewCellStyle99.SelectionForeColor = Color.FromArgb(21, 43, 68);
-            dataGridViewCellStyle99.WrapMode = DataGridViewTriState.False;
-            dgvBorrowers.DefaultCellStyle = dataGridViewCellStyle99;
-            dgvBorrowers.EnableHeadersVisualStyles = false;
-            dgvBorrowers.Location = new Point(20, 65);
-            dgvBorrowers.MultiSelect = false;
-            dgvBorrowers.Name = "dgvBorrowers";
-            dgvBorrowers.ReadOnly = true;
-            dgvBorrowers.RowHeadersVisible = false;
-            dgvBorrowers.RowHeadersWidthSizeMode = DataGridViewRowHeadersWidthSizeMode.DisableResizing;
-            dgvBorrowers.RowTemplate.Height = 40;
-            dgvBorrowers.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgvBorrowers.Size = new Size(955, 427);
-            dgvBorrowers.TabIndex = 1;
-            // 
-            // colBorrowerID
-            // 
-            colBorrowerID.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
-            colBorrowerID.HeaderText = "Borrower ID";
-            colBorrowerID.Name = "colBorrowerID";
-            colBorrowerID.ReadOnly = true;
-            colBorrowerID.SortMode = DataGridViewColumnSortMode.NotSortable;
-            // 
-            // colDepartmentCourse
-            // 
-            colDepartmentCourse.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
-            colDepartmentCourse.HeaderText = "Department / Course";
-            colDepartmentCourse.Name = "colDepartmentCourse";
-            colDepartmentCourse.ReadOnly = true;
-            colDepartmentCourse.SortMode = DataGridViewColumnSortMode.NotSortable;
-            // 
-            // colContactNumber
-            // 
-            colContactNumber.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
-            colContactNumber.HeaderText = "Contact Number";
-            colContactNumber.Name = "colContactNumber";
-            colContactNumber.ReadOnly = true;
-            colContactNumber.SortMode = DataGridViewColumnSortMode.NotSortable;
-            // 
-            // colBorrowerStatus
-            // 
-            colBorrowerStatus.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
-            colBorrowerStatus.HeaderText = "Account Status";
-            colBorrowerStatus.Name = "colBorrowerStatus";
-            colBorrowerStatus.ReadOnly = true;
-            colBorrowerStatus.SortMode = DataGridViewColumnSortMode.NotSortable;
-            // 
-            // colBorrowerType
-            // 
-            colBorrowerType.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
-            colBorrowerType.HeaderText = "Borrower Type";
-            colBorrowerType.Name = "colBorrowerType";
-            colBorrowerType.ReadOnly = true;
-            colBorrowerType.SortMode = DataGridViewColumnSortMode.NotSortable;
-            // 
-            // colBorrowerNumber
-            // 
-            colBorrowerNumber.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
-            colBorrowerNumber.HeaderText = "Borrower Number";
-            colBorrowerNumber.Name = "colBorrowerNumber";
-            colBorrowerNumber.ReadOnly = true;
-            colBorrowerNumber.SortMode = DataGridViewColumnSortMode.NotSortable;
-            // 
-            // colBorrowerName
-            // 
-            colBorrowerName.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
-            colBorrowerName.HeaderText = "Full Name";
-            colBorrowerName.Name = "colBorrowerName";
-            colBorrowerName.ReadOnly = true;
-            colBorrowerName.SortMode = DataGridViewColumnSortMode.NotSortable;
-            // 
-            // lblBorrowersTableTitle
-            // 
-            lblBorrowersTableTitle.BackColor = Color.Transparent;
-            lblBorrowersTableTitle.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblBorrowersTableTitle.ForeColor = Color.DarkSlateGray;
-            lblBorrowersTableTitle.Location = new Point(25, 20);
-            lblBorrowersTableTitle.Name = "lblBorrowersTableTitle";
-            lblBorrowersTableTitle.Size = new Size(400, 30);
-            lblBorrowersTableTitle.TabIndex = 0;
-            lblBorrowersTableTitle.Text = "Registered Borrowers";
-            // 
-            // btnDeleteBorrower
-            // 
-            btnDeleteBorrower.BackColor = Color.FromArgb(190, 65, 65);
-            btnDeleteBorrower.Cursor = Cursors.Hand;
-            btnDeleteBorrower.FlatAppearance.BorderSize = 0;
-            btnDeleteBorrower.FlatStyle = FlatStyle.Flat;
-            btnDeleteBorrower.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnDeleteBorrower.ForeColor = Color.White;
-            btnDeleteBorrower.Location = new Point(330, 175);
-            btnDeleteBorrower.Name = "btnDeleteBorrower";
-            btnDeleteBorrower.Size = new Size(110, 40);
-            btnDeleteBorrower.TabIndex = 10;
-            btnDeleteBorrower.Text = "Delete";
-            btnDeleteBorrower.UseVisualStyleBackColor = false;
-            // 
-            // btnEditBorrower
-            // 
-            btnEditBorrower.BackColor = Color.FromArgb(40, 107, 170);
-            btnEditBorrower.Cursor = Cursors.Hand;
-            btnEditBorrower.FlatAppearance.BorderSize = 0;
-            btnEditBorrower.FlatStyle = FlatStyle.Flat;
-            btnEditBorrower.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnEditBorrower.ForeColor = Color.White;
-            btnEditBorrower.Location = new Point(205, 175);
-            btnEditBorrower.Name = "btnEditBorrower";
-            btnEditBorrower.Size = new Size(110, 40);
-            btnEditBorrower.TabIndex = 9;
-            btnEditBorrower.Text = "Edit";
-            btnEditBorrower.UseVisualStyleBackColor = false;
-            // 
-            // btnAddBorrower
-            // 
-            btnAddBorrower.BackColor = Color.FromArgb(40, 145, 100);
-            btnAddBorrower.Cursor = Cursors.Hand;
-            btnAddBorrower.FlatAppearance.BorderSize = 0;
-            btnAddBorrower.FlatStyle = FlatStyle.Flat;
-            btnAddBorrower.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnAddBorrower.ForeColor = Color.White;
-            btnAddBorrower.Location = new Point(30, 175);
-            btnAddBorrower.Name = "btnAddBorrower";
-            btnAddBorrower.Size = new Size(160, 40);
-            btnAddBorrower.TabIndex = 8;
-            btnAddBorrower.Text = "+ Add Borrower";
-            btnAddBorrower.UseVisualStyleBackColor = false;
-            btnAddBorrower.Click += btnBorrowers_Click;
-            // 
-            // btnSearchBorrowers
-            // 
-            btnSearchBorrowers.BackColor = Color.FromArgb(40, 107, 170);
-            btnSearchBorrowers.Cursor = Cursors.Hand;
-            btnSearchBorrowers.FlatAppearance.BorderSize = 0;
-            btnSearchBorrowers.FlatStyle = FlatStyle.Flat;
-            btnSearchBorrowers.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnSearchBorrowers.ForeColor = Color.White;
-            btnSearchBorrowers.Location = new Point(715, 115);
-            btnSearchBorrowers.Name = "btnSearchBorrowers";
-            btnSearchBorrowers.Size = new Size(100, 38);
-            btnSearchBorrowers.TabIndex = 7;
-            btnSearchBorrowers.Text = "Search";
-            btnSearchBorrowers.UseVisualStyleBackColor = false;
-            // 
-            // cmbBorrowerStatus
-            // 
-            cmbBorrowerStatus.BackColor = Color.White;
-            cmbBorrowerStatus.DropDownStyle = ComboBoxStyle.DropDownList;
-            cmbBorrowerStatus.ForeColor = Color.FromArgb(51, 51, 51);
-            cmbBorrowerStatus.FormattingEnabled = true;
-            cmbBorrowerStatus.Items.AddRange(new object[] { "All Statuses", "", "", "", "Active", "", "", "", "Inactive" });
-            cmbBorrowerStatus.Location = new Point(540, 115);
-            cmbBorrowerStatus.Name = "cmbBorrowerStatus";
-            cmbBorrowerStatus.Size = new Size(160, 25);
-            cmbBorrowerStatus.TabIndex = 6;
-            // 
-            // cmbBorrowerType
-            // 
-            cmbBorrowerType.BackColor = Color.White;
-            cmbBorrowerType.DropDownStyle = ComboBoxStyle.DropDownList;
-            cmbBorrowerType.ForeColor = Color.FromArgb(51, 51, 51);
-            cmbBorrowerType.FormattingEnabled = true;
-            cmbBorrowerType.Items.AddRange(new object[] { "All Types", "", "", "", "Student", "", "", "", "Faculty", "", "", "", "Staff" });
-            cmbBorrowerType.Location = new Point(345, 115);
-            cmbBorrowerType.Name = "cmbBorrowerType";
-            cmbBorrowerType.Size = new Size(180, 25);
-            cmbBorrowerType.TabIndex = 5;
-            // 
-            // txtSearchBorrowers
-            // 
-            txtSearchBorrowers.BackColor = Color.White;
-            txtSearchBorrowers.ForeColor = Color.LightGray;
-            txtSearchBorrowers.Location = new Point(30, 115);
-            txtSearchBorrowers.Name = "txtSearchBorrowers";
-            txtSearchBorrowers.Size = new Size(300, 25);
-            txtSearchBorrowers.TabIndex = 3;
-            txtSearchBorrowers.Text = "Borrower ID";
-            // 
-            // lblBorrowersSubtitle
-            // 
-            lblBorrowersSubtitle.BackColor = Color.Transparent;
-            lblBorrowersSubtitle.ForeColor = Color.DimGray;
-            lblBorrowersSubtitle.Location = new Point(33, 75);
-            lblBorrowersSubtitle.Name = "lblBorrowersSubtitle";
-            lblBorrowersSubtitle.Size = new Size(700, 25);
-            lblBorrowersSubtitle.TabIndex = 4;
-            lblBorrowersSubtitle.Text = "Manage people who borrow equipment and their information.";
-            // 
-            // lblBorrowersTitle
-            // 
-            lblBorrowersTitle.BackColor = Color.Transparent;
-            lblBorrowersTitle.Font = new Font("Segoe UI", 20.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblBorrowersTitle.ForeColor = Color.DarkSlateGray;
-            lblBorrowersTitle.Location = new Point(30, 25);
-            lblBorrowersTitle.Name = "lblBorrowersTitle";
-            lblBorrowersTitle.Size = new Size(500, 45);
-            lblBorrowersTitle.TabIndex = 3;
-            lblBorrowersTitle.Text = "Borrowers Management";
-            // 
             // MainForm
             // 
-            AutoScaleDimensions = new SizeF(7F, 17F);
+            AutoScaleDimensions = new SizeF(9F, 21F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(245, 247, 250);
             ClientSize = new Size(1264, 862);
@@ -2088,6 +2132,18 @@
             pnlHeader.PerformLayout();
             pnlSidebar.ResumeLayout(false);
             pnlContent.ResumeLayout(false);
+            pnlReturnsPage.ResumeLayout(false);
+            pnlReturnsPage.PerformLayout();
+            pnlReturnsTable.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)dgvReturns).EndInit();
+            pnlHistoryPage.ResumeLayout(false);
+            pnlHistoryPage.PerformLayout();
+            pnlHistoryTable.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)dgvHistory).EndInit();
+            pnlBorrowersPage.ResumeLayout(false);
+            pnlBorrowersPage.PerformLayout();
+            pnlBorrowersTable.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)dgvBorrowers).EndInit();
             pnlEquipmentPage.ResumeLayout(false);
             pnlEquipmentPage.PerformLayout();
             pnlEquipmentForm.ResumeLayout(false);
@@ -2108,18 +2164,6 @@
             pnlBorrowedEquipment.ResumeLayout(false);
             pnlOverdueEquipment.ResumeLayout(false);
             pnlAdminProfilePage.ResumeLayout(false);
-            pnlHistoryPage.ResumeLayout(false);
-            pnlHistoryPage.PerformLayout();
-            pnlHistoryTable.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)dgvHistory).EndInit();
-            pnlReturnsPage.ResumeLayout(false);
-            pnlReturnsPage.PerformLayout();
-            pnlReturnsTable.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)dgvReturns).EndInit();
-            pnlBorrowersPage.ResumeLayout(false);
-            pnlBorrowersPage.PerformLayout();
-            pnlBorrowersTable.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)dgvBorrowers).EndInit();
             ResumeLayout(false);
         }
 

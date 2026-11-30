@@ -1,47 +1,42 @@
-﻿
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Drawing;
+using System.Linq;
 using System.Windows.Forms;
 
 namespace BorrowEase
 {
     public partial class LoginForm : Form
     {
-        // Temporary accounts stored only while the application is running
         private static Dictionary<string, string> borrowerAccounts =
-            new Dictionary<string, string>(
-                StringComparer.OrdinalIgnoreCase
-            );
+            new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
 
-        // Temporary Admin credentials
         private const string AdminUsername = "admin";
         private const string AdminPassword = "Admin123!";
 
         public LoginForm()
         {
             InitializeComponent();
+
+            lblBrandName.AutoSize = false;
+            lblBrandName.Left = 0;
+            lblBrandName.Width = lblBrandName.Parent?.Width ?? 420;
+            lblBrandName.TextAlign = ContentAlignment.MiddleCenter;
+
             ShowLoginSection();
         }
 
-        // Show or hide login password
         private void chkShowPassword_CheckedChanged(object sender, EventArgs e)
         {
-            txtPassword.UseSystemPasswordChar =
-                !chkShowPassword.Checked;
+            txtPassword.UseSystemPasswordChar = !chkShowPassword.Checked;
         }
 
-        // Show or hide signup password and confirm password
         private void chkSignupShowPassword_CheckedChanged(object sender, EventArgs e)
         {
-            txtSignupPassword.UseSystemPasswordChar =
-                !chkSignupShowPassword.Checked;
-
-            txtConfirmPassword.UseSystemPasswordChar =
-                !chkSignupShowPassword.Checked;
+            txtSignupPassword.UseSystemPasswordChar = !chkSignupShowPassword.Checked;
+            txtConfirmPassword.UseSystemPasswordChar = !chkSignupShowPassword.Checked;
         }
 
-        // Show Login section
         private void ShowLoginSection()
         {
             pnlLoginSection.Visible = true;
@@ -54,7 +49,6 @@ namespace BorrowEase
             btnShowSignup.ForeColor = Color.FromArgb(22, 45, 73);
         }
 
-        // Show Signup section
         private void ShowSignupSection()
         {
             pnlLoginSection.Visible = false;
@@ -81,14 +75,12 @@ namespace BorrowEase
             ShowSignupSection();
         }
 
-        // LOGIN
         private void btnSignIn_Click(object sender, EventArgs e)
         {
             string username = txtUsername.Text.Trim();
             string password = txtPassword.Text;
 
-            if (string.IsNullOrWhiteSpace(username) ||
-                string.IsNullOrWhiteSpace(password))
+            if (string.IsNullOrWhiteSpace(username) || string.IsNullOrWhiteSpace(password))
             {
                 MessageBox.Show(
                     "Please enter your username and password.",
@@ -96,15 +88,10 @@ namespace BorrowEase
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Warning
                 );
-
                 return;
             }
 
-            // Check temporary Admin account
-            if (username.Equals(
-                    AdminUsername,
-                    StringComparison.OrdinalIgnoreCase) &&
-                password == AdminPassword)
+            if (username.Equals(AdminUsername, StringComparison.OrdinalIgnoreCase) && password == AdminPassword)
             {
                 MessageBox.Show(
                     "Welcome, Administrator!",
@@ -117,18 +104,14 @@ namespace BorrowEase
                 return;
             }
 
-            // Check temporarily registered Borrower accounts
-            if (borrowerAccounts.TryGetValue(username, out string savedPassword)
-                && password == savedPassword)
+            if (borrowerAccounts.TryGetValue(username, out string? savedPassword) && password == savedPassword)
             {
                 MessageBox.Show(
-                    "Your Borrower account login is successful. " +
-                    "The Borrower Dashboard has not been created yet.",
+                    "Your Borrower account login is successful!\nYour profile is already synced with the Admin Borrowers Registry.",
                     "Login Successful",
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Information
                 );
-
                 return;
             }
 
@@ -140,19 +123,15 @@ namespace BorrowEase
             );
         }
 
-        // OPEN ADMIN DASHBOARD
         private void OpenAdminDashboard()
         {
             MainForm adminDashboard = new MainForm();
 
-            // Return to this LoginForm when the Admin Dashboard closes
             adminDashboard.FormClosed += (sender, e) =>
             {
                 this.Show();
-
                 txtPassword.Clear();
                 txtUsername.Clear();
-
                 ShowLoginSection();
             };
 
@@ -160,7 +139,6 @@ namespace BorrowEase
             adminDashboard.Show();
         }
 
-        // SIGN UP
         private void btnCreateAccount_Click(object sender, EventArgs e)
         {
             string username = txtSignupUsername.Text.Trim();
@@ -177,13 +155,10 @@ namespace BorrowEase
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Warning
                 );
-
                 return;
             }
 
-            if (username.Equals(
-                AdminUsername,
-                StringComparison.OrdinalIgnoreCase))
+            if (username.Equals(AdminUsername, StringComparison.OrdinalIgnoreCase))
             {
                 MessageBox.Show(
                     "This username is reserved for the Administrator.",
@@ -191,7 +166,6 @@ namespace BorrowEase
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Warning
                 );
-
                 return;
             }
 
@@ -203,7 +177,6 @@ namespace BorrowEase
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Warning
                 );
-
                 return;
             }
 
@@ -215,44 +188,56 @@ namespace BorrowEase
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Warning
                 );
-
                 return;
             }
 
-            // Save temporary Borrower account
             borrowerAccounts.Add(username, password);
 
+            int nextId = MainForm.SharedBorrowers.Count == 0
+                ? 1
+                : MainForm.SharedBorrowers.Max(b => b.BorrowerID) + 1;
+
+            MainForm.SharedBorrowers.Add(new MainForm.BorrowerRecord
+            {
+                BorrowerID = nextId,
+                BorrowerNumber = $"BRW-{202600 + nextId}",
+                FullName = username,
+                BorrowerType = "Student",
+                DepartmentCourse = "Self-Registered",
+                ContactNumber = "N/A",
+                AccountStatus = "Active"
+            });
+
             MessageBox.Show(
-                "Your Borrower account has been registered successfully!\n\n" +
-                "You can now log in using your username and password.",
+                "Your Borrower account has been registered successfully!\n" +
+                "You are now listed in the Admin Borrowers Registry.",
                 "Registration Successful",
                 MessageBoxButtons.OK,
                 MessageBoxIcon.Information
             );
 
-            // Clear registration fields
             txtSignupUsername.Clear();
             txtSignupPassword.Clear();
             txtConfirmPassword.Clear();
 
-            // Return to Login section
             txtUsername.Text = username;
             txtPassword.Clear();
 
             ShowLoginSection();
         }
 
-        // FORGOT PASSWORD
-        private void lnkForgotPassword_LinkClicked(
-            object sender,
-            LinkLabelLinkClickedEventArgs e)
+        private void lnkForgotPassword_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
         {
             MessageBox.Show(
-                "Password recovery functionality will be added next.",
+                "Please contact the Administrator to reset your password.",
                 "Forgot Password",
                 MessageBoxButtons.OK,
                 MessageBoxIcon.Information
             );
+        }
+
+        private void lblBrandName_Click(object sender, EventArgs e)
+        {
         }
     }
 }
